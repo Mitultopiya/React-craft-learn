@@ -1,0 +1,117 @@
+/* ============================================================
+   REACTCRAFT — "CRAFTED STUDIO" COLOR & TYPOGRAPHY SYSTEM
+   Edit any color variable below to re-theme the entire site!
+   ============================================================ */
+
+:root {
+  /* Light Mode (Default — Warm Editorial Alabaster) */
+  --bg-canvas: #FAF8F5;
+  --bg-sidebar: #F3F0EA;
+  --bg-surface: #FFFFFF;
+  --bg-subtle: #F7F5F0;
+
+  --accent-primary: #0D6E5C;
+  --accent-primary-hover: #095244;
+  --accent-primary-soft: #EBF7F4;
+  --accent-primary-border: #B7E4D8;
+
+  --accent-warm: #C85A17;
+  --accent-warm-soft: #FFF5ED;
+  --accent-warm-border: #F5CFAF;
+
+  --text-primary: #18181B;
+  --text-secondary: #52525B;
+  --text-muted: #71717A;
+
+  --border-light: #E6E2D8;
+  --border-strong: #D4CFC3;
+
+  --code-bg: #1E1F24;
+  --code-header: #272930;
+  --code-text: #F4F4F5;
+  --code-inline-bg: #EFECE5;
+
+  --danger-bg: #FEF2F2;
+  --danger-border: #FECACA;
+  --danger-text: #B91C1C;
+
+  --success-bg: #ECFDF5;
+  --success-border: #A7F3D0;
+  --success-text: #047857;
+
+  --font-serif: 'Newsreader', Georgia, serif;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --shadow-sm: 0 1px 2px rgba(24, 24, 27, 0.05);
+  --shadow-md: 0 6px 20px rgba(24, 24, 27, 0.07);
+}
+
+/* Dark Mode — Activated via data-theme="dark" on <html> */
+[data-theme='dark'] {
+  --bg-canvas: #121316;
+  --bg-sidebar: #181A1F;
+  --bg-surface: #1F2229;
+  --bg-subtle: #252932;
+
+  --accent-primary: #2DD4BF;
+  --accent-primary-hover: #14B8A6;
+  --accent-primary-soft: rgba(45, 212, 191, 0.12);
+  --accent-primary-border: rgba(45, 212, 191, 0.3);
+
+  --accent-warm: #FB923C;
+  --accent-warm-soft: rgba(251, 146, 60, 0.12);
+  --accent-warm-border: rgba(251, 146, 60, 0.32);
+
+  --text-primary: #F4F4F5;
+  --text-secondary: #B4B4BC;
+  --text-muted: #8B8B96;
+
+  --border-light: #2A2E37;
+  --border-strong: #3A3F4B;
+
+  --code-bg: #0E1013;
+  --code-header: #171A20;
+  --code-text: #E4E4E7;
+  --code-inline-bg: #272B35;
+
+  --danger-bg: rgba(239, 68, 68, 0.12);
+  --danger-border: rgba(239, 68, 68, 0.35);
+  --danger-text: #FCA5A5;
+
+  --success-bg: rgba(16, 185, 129, 0.12);
+  --success-border: rgba(16, 185, 129, 0.35);
+  --success-text: #6EE7B7;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  font-size: 15.5px;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+code {
+  font-family: var(--font-mono);
+  font-size: 0.88em;
+  background: var(--code-inline-bg);
+  padding: 2px 6px;
+  border-radius: 4px;
+}
