@@ -1,4 +1,4 @@
-// Module 4 extracted from 4.pdf (7 dropdown topics) — Easy to edit!
+// Module 4 course content with topic-specific learning guides.
 export const module4 = {
   "id": "m4",
   "number": 4,
@@ -36,6 +36,16 @@ export const module4 = {
         "title": "Calling a handler immediately during render",
         "brokenCode": "<button onClick={sayHi()}>Hi</button> // BUG: runs immediately!",
         "fixedCode": "<button onClick={sayHi}>Hi</button> // or () => sayHi('Riya')"
+      },
+      "learningGuide": {
+        "overview": "These are the three most common events in React. onClick - runs when something is clicked CODE alert(\"Hello!\"); OUTPUT Clicking the button shows a popup saying Hello!...",
+        "whyItMatters": "Understanding onClick, onChange, onSubmit helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
       }
     },
     {
@@ -55,7 +65,17 @@ export const module4 = {
           "code": null
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "When you click a button, the browser creates its own event. React wraps it in its own version called a SyntheticEvent. Why? Chrome, Safari and Firefox handle events slightly...",
+        "whyItMatters": "Understanding Synthetic Events helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m4-t3",
@@ -74,7 +94,17 @@ export const module4 = {
           "code": "function App() {\n  function handleChange(e) {\n  }\n  return <input onChange={handleChange} />;\n}\n<input>"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "React automatically gives your handler an event object (usually named e or event). It holds information about what happened. CODE console.log(e.type); // what kind of event...",
+        "whyItMatters": "Understanding The Event Object helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m4-t4",
@@ -93,7 +123,17 @@ export const module4 = {
           "code": "function App() {\n  function greet(name) {\n  }\n  return (\n    <div>\n      <button onClick={() => greet(\"Amit\")}>Greet Amit</button>\n      <button onClick={() => greet(\"Sara\")}>Greet Sara</button>\n    </div>\n  );\n}\n<button onClick={(e) => greet(\"Amit\", e)}>Greet</button>"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "Sometimes you want to send extra data to your function. Use an arrow function. CODE alert(\"Hello, \" + name); OUTPUT First button shows Hello, Amit. Second button shows Hello,...",
+        "whyItMatters": "Understanding Passing Arguments to Handlers helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m4-t5",
@@ -112,7 +152,17 @@ export const module4 = {
           "code": "function App() {\n  function handleClick(e) {\n  }\n  return <a href=\"https://google.com\" onClick={handleClick}>Go to Google</a>;\n}"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "preventDefault() - stops the browser's default behavior Some elements do things automatically. A form reloads the page. A link opens a new page. preventDefault() cancels...",
+        "whyItMatters": "Understanding preventDefault() and stopPropagation() helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m4-t6",
@@ -131,7 +181,17 @@ export const module4 = {
           "code": "function App() {\n  return (\n    <div onClick={() => console.log(\"Parent clicked\")}>\n      <button onClick={() => console.log(\"Button clicked\")}>\n      </button>\n    </div>\n  );\n}\n<button\n  onClick={(e) => {\n  }}\n</button>\n<div onClickCapture={() => console.log(\"Parent (capture)\")}>\n  <button onClick={() => console.log(\"Button\")}>Click</button>\n</div>"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "Bubbling (the default) When you click an inner element, the event bubbles up to its parents, like a bubble rising in water. CODE Click Me OUTPUT Click the button, console...",
+        "whyItMatters": "Understanding Event Bubbling and Capturing helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m4-t7",
@@ -150,7 +210,17 @@ export const module4 = {
           "code": "<button onClick={() => alert(\"Hi!\")}>Click</button>\nfunction App() {\n  function handleClick() {\n    // many more lines...\n  }\n  return <button onClick={handleClick}>Click</button>;\n}\n Use an arrow function to pass arguments."
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "Inline - written directly inside JSX CODE Good for short, simple actions. Separate - written as a named function CODE alert(\"Hi!\"); console.log(\"Button was clicked\"); Good...",
+        "whyItMatters": "Understanding Inline vs Separate Handler Functions helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     }
   ],
   "questions": [

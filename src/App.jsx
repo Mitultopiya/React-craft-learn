@@ -64,10 +64,6 @@ export default function App() {
   const nextTopic =
     currentIndex < ALL_TOPICS.length - 1 ? ALL_TOPICS[currentIndex + 1] : null;
 
-  const completionPercent = Math.round(
-    (completedTopics.length / Math.max(1, ALL_TOPICS.length)) * 100
-  );
-
   const handleChangeTab = (tabId) => {
     setActiveTab(tabId);
     if (tabId === 'projects' || tabId === 'interview') {
@@ -108,8 +104,6 @@ export default function App() {
       <Header
         activeTab={activeTab}
         setActiveTab={handleChangeTab}
-        completionPercent={completionPercent}
-        streakDays={7}
         theme={theme}
         onToggleTheme={() => setTheme((t) => (t === 'light' ? 'dark' : 'light'))}
         onOpenSearch={() => setSearchOpen(true)}

@@ -1,4 +1,4 @@
-// Module 7 extracted from 7.pdf (9 dropdown topics) — Easy to edit!
+// Module 7 course content with topic-specific learning guides.
 export const module7 = {
   "id": "m7",
   "number": 7,
@@ -36,6 +36,16 @@ export const module7 = {
         "title": "Initializing controlled input state as undefined",
         "brokenCode": "const [email, setEmail] = useState(); // Console warning!",
         "fixedCode": "const [email, setEmail] = useState(''); // Always use empty string"
+      },
+      "learningGuide": {
+        "overview": "Every form field has a value. The question is: who keeps that value? Type Who keeps the value? Real-life example Controlled React (in state) A teacher writes every answer on...",
+        "whyItMatters": "Understanding Controlled vs Uncontrolled Components helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
       }
     },
     {
@@ -55,7 +65,17 @@ export const module7 = {
           "code": "<input> value attribute value={state}\nfunction MessageForm() {\n  const [message, setMessage] = useState(\"Hi\");\n  const [city, setCity] = useState(\"surat\");\n  return (\n    <div>\n        onChange={(e) => setMessage(e.target.value)}\n      <select value={city} onChange={(e) => setCity(e.target.value)}>\n      </select>\n    </div>\n  );\n}"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "In React, all three work the same way: value + onChange. This is simpler than plain HTML. Element In plain HTML In React <textarea> text between the tags value={state} (like...",
+        "whyItMatters": "Understanding Input, Textarea and Select helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m7-t3",
@@ -74,7 +94,17 @@ export const module7 = {
           "code": "function Preferences() {\n  const [agree, setAgree] = useState(false);\n  const [size, setSize] = useState(\"M\");\n  const [hobbies, setHobbies] = useState([]);\n  function toggleHobby(hobby) {\n      setHobbies(hobbies.filter((h) => h !== hobby));   // remove\n    } else {\n    }\n  }\n  return (\n    <div>\n        <input\n          onChange={(e) => setAgree(e.target.checked)}\n      </label>\n      {[\"S\", \"M\", \"L\"].map((s) => (\n          <input\n            onChange={(e) => setSize(e.target.value)}\n        </label>\n      {[\"Music\", \"Chess\"].map((hobby) => (\n          <input\n            onChange={() => toggleHobby(hobby)}\n        </label>\n    </div>\n  );\n}"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "These two are different. They use checked (true or false), not value. Input Prop to control it Read it with State type Checkbox (one) checked={state} e.target.checked true /...",
+        "whyItMatters": "Understanding Checkbox and Radio helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m7-t4",
@@ -93,7 +123,17 @@ export const module7 = {
           "code": "function SignupForm() {\n  const [form, setForm] = useState({\n  });\n  function handleChange(e) {\n    const { name, value, type, checked } = e.target;\n    setForm((prev) => ({\n    }));\n  }\n  return (\n      <input name=\"name\" value={form.name} onChange={handleChange} />\n      <input name=\"email\" value={form.email} onChange={handleChange} />\n      <input\n    </form>\n  );\n}\nconst { name, value } = e.target Get the field's name and its new value"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "A form with 10 fields should not need 10 useState calls and 10 handlers. Instead, keep one object in state and use one handler. The trick: give each input a name that matches...",
+        "whyItMatters": "Understanding Handling Multiple Inputs with One Handler helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m7-t5",
@@ -112,7 +152,17 @@ export const module7 = {
           "code": "function LoginForm() {\n  const [form, setForm] = useState({ email: \"\", password: \"\" });\n  function handleChange(e) {\n  }\n  function handleSubmit(e) {\n  }\n  return (\n      <input name=\"email\" value={form.email} onChange={handleChange} />\n      <input\n      <button type=\"submit\">Log in</button>\n    </form>\n  );\n}\nfunction QuickForm() {\n  function handleSubmit(e) {\n    const data = Object.fromEntries(new FormData(e.target));\n  }\n  return (\n      <input name=\"username\" defaultValue=\"riya\" />\n      <input name=\"city\" defaultValue=\"Surat\" />\n      <button>Save</button>\n    </form>\n  );\n}"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "Put onSubmit on the <form>, not onClick on the button. That way pressing Enter also submits the form. Always call e.preventDefault(). Without it, the browser reloads the page...",
+        "whyItMatters": "Understanding Form Submission helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m7-t6",
@@ -131,7 +181,17 @@ export const module7 = {
           "code": "2 Write a validate() function that returns the errors\nfunction SignupForm() {\n  const [email, setEmail] = useState(\"\");\n  const [password, setPassword] = useState(\"\");\n  const [errors, setErrors] = useState({});\n  function validate() {\n    const newErrors = {};\n    }\n    }\n  }\n  function handleSubmit(e) {\n    const newErrors = validate();\n    }\n  }\n  return (\n      <input value={email} onChange={(e) => setEmail(e.target.value)} />\n      {errors.email && <p className=\"error\">{errors.email}</p>}\n      <input\n        onChange={(e) => setPassword(e.target.value)}\n      {errors.password && <p className=\"error\">{errors.password}</p>}\n      <button type=\"submit\">Sign up</button>\n    </form>\n  );\n}"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "Validation means checking that the user's input is correct before using it. A simple plan that works well: Step What to do 1 Keep an errors object in state 3 Call it on...",
+        "whyItMatters": "Understanding Basic Validation helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m7-t7",
@@ -150,7 +210,17 @@ export const module7 = {
           "code": "function FileDemo() {\n  const [info, setInfo] = useState(\"No file chosen\");\n  function handleChange(e) {\n    const file = e.target.files[0];        // the first chosen file\n    }\n  }\n  return (\n    <div>\n      <input type=\"file\" onChange={handleChange} />\n    </div>\n  );\n}\nconst MAX_SIZE = 2 * 1024 * 1024;               // 2 MB\n}\n}\nconst previewUrl = URL.createObjectURL(file);   // use in <img src={previewUrl} />\n// Upload with FormData\nconst data = new FormData();"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "A file input is always uncontrolled. For safety, you cannot set its value with code. You only read the file the user chose, from e.target.files. if (file) {...",
+        "whyItMatters": "Understanding File Input Basics helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m7-t8",
@@ -169,7 +239,17 @@ export const module7 = {
           "code": "Install it: npm install react-hook-form\nimport { useForm } from \"react-hook-form\";\nfunction ContactForm() {\n  const {\n  } = useForm();\n  function onSubmit(data) {\n  }\n  return (\n      <input {...register(\"name\", { required: \"Name is required\" })} />\n      <input\n          },\n        })}\n      <button type=\"submit\">Send</button>\n    </form>\n  );\n}"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "React Hook Form is a popular library that makes forms shorter and faster. You do not need useState for every field. It keeps the values for you (using uncontrolled inputs),...",
+        "whyItMatters": "Understanding React Hook Form (Intro) helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m7-t9",
@@ -188,7 +268,17 @@ export const module7 = {
           "code": "Install it: npm install zod\nimport { z } from \"zod\";\nconst schema = z.object({\n});\nconst good = schema.safeParse({ name: \"Riya\", email: \"riya@mail.com\", age: 25 });\nconst bad = schema.safeParse({ name: \"R\", email: \"nope\", age: 15 });\nconsole.log(bad.error.issues.map((i) => i.path.join(\".\") + \": \" + i.message));\nconst schema = z.object({\n});\nconst schema = z\n  })\n  .refine((d) => d.password === d.confirm, {\n  });\nconst result = schema.safeParse({ password: \"secret1\", confirm: \"secret2\" });\nconsole.log(result.error.issues.map((i) => i.path + \": \" + i.message));\nInstall the bridge: npm install @hookform/resolvers. Then give your schema to useForm with\nimport { useForm } from \"react-hook-form\";\nimport { zodResolver } from \"@hookform/resolvers/zod\";\nimport { z } from \"zod\";\nconst schema = z.object({\n});\nfunction LoginForm() {\n  const {\n  } = useForm({ resolver: zodResolver(schema) });\n  return (\n    <form onSubmit={handleSubmit((data) => console.log(data))}>\n      <input {...register(\"email\")} />\n      <input type=\"password\" {...register(\"password\")} />\n      <button type=\"submit\">Log in</button>\n    </form>"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "Writing if checks everywhere gets messy. Zod lets you describe the shape of valid data once, in a schema. Then Zod checks the data for you. name: z.string().min(2, \"Name must...",
+        "whyItMatters": "Understanding Schema Validation with Zod (Intro) helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     }
   ],
   "questions": [

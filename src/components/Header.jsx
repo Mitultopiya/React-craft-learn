@@ -1,5 +1,5 @@
 import React from 'react';
-import { Atom, Flame, Menu, Moon, Search, Sun } from 'lucide-react';
+import { Atom, Menu, Moon, Search, Sun } from 'lucide-react';
 
 const NAV_ITEMS = [
   { id: 'learn', label: 'Learn' },
@@ -11,8 +11,6 @@ const NAV_ITEMS = [
 export default function Header({
   activeTab,
   setActiveTab,
-  completionPercent,
-  streakDays,
   theme,
   onToggleTheme,
   onOpenSearch,
@@ -58,18 +56,6 @@ export default function Header({
           </span>
           <span className="kbd-badge">Ctrl K</span>
         </button>
-
-        <div className="progress-chip" title="Overall Course Completion">
-          <span className="progress-chip-text">{completionPercent}% Completed</span>
-          <div className="progress-track">
-            <div className="progress-fill" style={{ width: `${completionPercent}%` }} />
-          </div>
-        </div>
-
-        <div className="streak-chip" title="Learning Streak">
-          <Flame size={14} />
-          <span>{streakDays} day streak</span>
-        </div>
 
         <button
           className="icon-btn"

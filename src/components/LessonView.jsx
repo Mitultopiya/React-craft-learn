@@ -2,10 +2,10 @@ import React, { useMemo, useState } from 'react';
 import { ArrowLeft, ArrowRight, Check, CheckCircle2, Clock, Copy, Lightbulb } from 'lucide-react';
 import LivePlayground, { HighlightedCode } from './LivePlayground.jsx';
 import ExerciseWidget from './ExerciseWidget.jsx';
-import { PRACTICE_QUIZZES } from '../data/practiceQuizzes.js';
 import { TOPIC_EXERCISES } from '../data/topicExercises.js';
+import { TOPIC_ENHANCEMENTS } from '../data/topicEnhancements.js';
 
-function SectionCodeExample({ title, code, accent = 'primary' }) {
+function SectionCodeExample({ title, code, accent = 'primary', topicTitle = 'React practice' }) {
   const [copied, setCopied] = useState(false);
 
   const handleCopy = () => {
@@ -45,12 +45,12 @@ export default function LessonView({
   onNavigateTopic
 }) {
   const [mistakeMode, setMistakeMode] = useState('broken');
+  const enhancement = TOPIC_ENHANCEMENTS[topic.id];
 
   // Topic-wise 5 questions for every single topic!
   const exerciseQuestions = useMemo(() => {
     return (
-      TOPIC_EXERCISES[topic.id] ||
-      (PRACTICE_QUIZZES[moduleData.id] || []).slice(0, 5)
+      TOPIC_EXERCISES[topic.id] || []
     );
   }, [topic.id, moduleData.id]);
 
@@ -77,6 +77,36 @@ export default function LessonView({
 
       <p className="lesson-lead">{topic.summary}</p>
 
+      {topic.learningGuide && (
+        <section className="learning-guide-card" aria-label="Learning guide">
+          <div className="learning-guide-heading">
+            <span className="learning-guide-kicker">STUDY GUIDE</span>
+            <h2>Understand {topic.title.replace(/^\\d+(?:\\.\\d+)*\\s*/, '')}</h2>
+          </div>
+          <p>{topic.learningGuide.overview}</p>
+          <div className="learning-guide-why">
+            <strong>Why this matters</strong>
+            <p>{topic.learningGuide.whyItMatters}</p>
+          </div>
+          <h3>How to learn this topic</h3>
+          <ol>
+            {topic.learningGuide.studySteps.map((step, index) => (
+              <li key={index}>{step}</li>
+            ))}
+          </ol>
+        </section>
+      )}
+
+      {enhancement && (
+        <section className="deep-dive-card" aria-label="Detailed lesson explanation">
+          <div className="deep-dive-kicker">DETAILED EXPLANATION</div>
+          <h2>{topic.title}: simple explanation</h2>
+          <p>{enhancement.deepExplanation}</p>
+          <h3>Key points to remember</h3>
+          <ul>{enhancement.keyTakeaways.map((point, index) => <li key={index}>{point}</li>)}</ul>
+        </section>
+      )}
+
       {/* Plain-English Analogy Callout */}
       {topic.analogy && (
         <div className="analogy-box">
@@ -88,7 +118,7 @@ export default function LessonView({
         </div>
       )}
 
-      {/* W3Schools-Style Example Box + Run Example Live Modal */}
+      {/* Lesson code examples */}
       {topic.playground && <LivePlayground playground={topic.playground} />}
 
       {/* Detailed Topic-Wise Sections (All code blocks in clean W3Schools Example style) */}
@@ -100,6 +130,7 @@ export default function LessonView({
             <SectionCodeExample
               title={sec.codeTitle || 'Example.jsx'}
               code={sec.code}
+              topicTitle={topic.title}
             />
           )}
         </section>
@@ -142,11 +173,12 @@ export default function LessonView({
                 : topic.commonMistake.fixedCode
             }
             accent={mistakeMode === 'broken' ? 'danger' : 'primary'}
+            topicTitle={topic.title}
           />
         </section>
       )}
 
-      {/* Topic-Wise W3Schools-Style 5-Question Exercise */}
+      {/* Topic-wise 3-question exercise */}
       <section id="exercise" className="questions-section">
         <ExerciseWidget
           key={topic.id}

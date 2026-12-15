@@ -1,4 +1,4 @@
-// Module 2 extracted from 2.pdf (33 dropdown topics) — Easy to edit!
+// Module 2 course content with topic-specific learning guides.
 export const module2 = {
   "id": "m2",
   "number": 2,
@@ -36,6 +36,16 @@ export const module2 = {
         "title": "Mutating props directly inside a child",
         "brokenCode": "function Price(props) {\n  props.amount = props.amount * 0.9; // BUG!\n}",
         "fixedCode": "function Price({ amount }) {\n  const discounted = amount * 0.9; // FIX!\n}"
+      },
+      "learningGuide": {
+        "overview": "A component is a reusable UI block in React. Instead of writing the same UI again and again, we create a component once and reuse it wherever we need it. Example Here,...",
+        "whyItMatters": "Understanding What are Components? helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
       }
     },
     {
@@ -55,7 +65,17 @@ export const module2 = {
           "code": "A functional component is a JavaScript function that returns JSX.\nfunction ComponentName() {\nreturn (\n<div>\n</div>\n);\n}\nfunction Header() {\nreturn <h1>My Website</h1>;\n}\nfunction App() {\nreturn (\n<div>\n</div>\n);\n}\nfunction Header() {\nreturn <h1>Header</h1>;\n}"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "Basic Syntax Content Example Use the component: <Header /> Important Component names should normally start with an uppercase letter. 2 Correct: <Header />",
+        "whyItMatters": "Understanding Functional Components helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m2-t3",
@@ -74,7 +94,17 @@ export const module2 = {
           "code": "function UserCard() {\nreturn (\n<div>\n</div>\n);\n}\nfunction App() {\nreturn (\n<div>\n</div>\n);\n}\nfunction App() {\nreturn (\n<div>\n</div>\n);\n}"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "<h2>Mitul</h2> <p>Full Stack Developer</p> <UserCard /> The UserCard component can be reused multiple times. <UserCard /> <UserCard /> <UserCard />",
+        "whyItMatters": "Understanding Functional Component Example helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m2-t4",
@@ -93,7 +123,17 @@ export const module2 = {
           "code": "import React from \"react\";\nreturn <h1>Welcome to React</h1>;\n}\n}\nfunction App() {\nreturn <Welcome />;\n}"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "Before modern React, class components were commonly used. A class component uses JavaScript classes and extends React.Component . 3 Example class Welcome extends...",
+        "whyItMatters": "Understanding Class Components — Introduction Only helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m2-t5",
@@ -112,7 +152,17 @@ export const module2 = {
           "code": "function Header() {\nreturn <h1>Header</h1>;\n}\nfunction header() {\nreturn <h1>Header</h1>;\n}\nfunction UserCard() {}\nfunction ProductList() {}\nfunction LoginForm() {}\nfunction StudentProfile() {}\nfunction usercard() {}\nfunction product_list() {}\nfunction loginform() {}\nfunction Navbar() {}\nfunction Footer() {}\nfunction ProductCard() {}\nfunction StudentTable() {}\nfunction Box1() {}\nfunction Test() {}\nfunction ABC() {}"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "React components should follow proper naming conventions. 4 Rule 1 — Start with uppercase Correct: Incorrect: Rule 2 — Use PascalCase Recommended: Avoid: Rule 3 — Component...",
+        "whyItMatters": "Understanding Component Naming Rules helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m2-t6",
@@ -131,7 +181,17 @@ export const module2 = {
           "code": "function Header() {\nreturn <header>Header</header>;\n}\nfunction Sidebar() {\nreturn <aside>Sidebar</aside>;\n}\nfunction MainContent() {\nreturn <main>Main Content</main>;\n}\nfunction Footer() {\nreturn <footer>Footer</footer>;\n}\nfunction App() {\nreturn (\n<div>\n</div>\n);\n}"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "Component composition means building a larger UI by combining smaller components. For example: App ├── Header ├── Sidebar ├── MainContent │ ├── ProductCard │ └── ProductCard...",
+        "whyItMatters": "Understanding Component Composition helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m2-t7",
@@ -150,7 +210,17 @@ export const module2 = {
           "code": "function Button() {\nreturn <button>Click Me</button>;\n}\nfunction Card() {\nreturn (\n<div>\n</div>\n);\n}\nfunction App() {\nreturn <Card />;\n}"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "A component can be used inside another component. This is called component nesting. Example <h2>Product</h2> <Button /> Component structure: App ↓ Card ↓ Button 7",
+        "whyItMatters": "Understanding Nesting Components helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m2-t8",
@@ -169,7 +239,17 @@ export const module2 = {
           "code": "function User({ name }) {\nreturn <h2>Hello {name}</h2>;\n}\nfunction App() {\nreturn (\n<div>\n</div>\n);\n}\nfunction User({ name })"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "Props means Properties. Props are used to pass data from one component to another. Usually: Parent Component ↓ Props ↓ Child Component Example <User name=\"Mitul\" /> Here:...",
+        "whyItMatters": "Understanding What are Props? helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m2-t9",
@@ -188,7 +268,17 @@ export const module2 = {
           "code": "function Student(props) {\nreturn <h2>{props.name}</h2>;\n}\nfunction App() {\nreturn (\n);\n}"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "Props are passed like HTML attributes. 8 Example <Student name=\"Mitul\" /> Output: Mitul",
+        "whyItMatters": "Understanding Passing Props helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m2-t10",
@@ -207,7 +297,17 @@ export const module2 = {
           "code": "function Student(props) {\nreturn (\n<div>\n</div>\n);\n}\nfunction App() {\nreturn (\n);\n}"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "You can pass multiple props. <h2>{props.name}</h2> <p>Age: {props.age}</p> <p>Course: {props.course}</p> <Student name=\"Mitul\" age={24} course=\"Full Stack Development\" />",
+        "whyItMatters": "Understanding Passing Multiple Props helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m2-t11",
@@ -226,7 +326,17 @@ export const module2 = {
           "code": "}}"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "Props are not limited to strings. 9 You can pass: String Number Boolean Array Object Function JSX String <User name=\"Mitul\" /> Number Use {} : <User age={24} /> Boolean <User...",
+        "whyItMatters": "Understanding Props Can Have Different Data Types helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m2-t12",
@@ -245,7 +355,17 @@ export const module2 = {
           "code": "function User(props) {\nreturn (\n<div>\n</div>\n);\n}\nfunction User({ name, age }) {\nreturn (\n<div>\n</div>\n);\n}"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "Instead of writing: 10 <h2>{props.name}</h2> <p>{props.age}</p> We can destructure props. <h2>{name}</h2> <p>{age}</p> This is cleaner and commonly used.",
+        "whyItMatters": "Understanding Destructuring Props helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m2-t13",
@@ -264,7 +384,17 @@ export const module2 = {
           "code": "function Product({ name, price, category }) {\nreturn (\n<div>\n</div>\n);\n}\nfunction App() {\nreturn (\n);\n}"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "<h2>{name}</h2> <p>Price: ₹{price}</p> <p>Category: {category}</p> <Product name=\"Laptop\" price={50000} category=\"Electronics\" /> 11",
+        "whyItMatters": "Understanding Destructuring Multiple Props helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m2-t14",
@@ -283,7 +413,17 @@ export const module2 = {
           "code": "function User({ name = \"Guest\" }) {\nreturn <h2>Hello {name}</h2>;\n}\nfunction User({\n}) {\nreturn (\n<div>\n</div>\n);\n}"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "Sometimes a prop may not be provided. You can provide a default value during destructuring. If we pass: <User name=\"Mitul\" /> Output: Hello Mitul If we use: <User /> Output:...",
+        "whyItMatters": "Understanding Default Props helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m2-t15",
@@ -302,7 +442,17 @@ export const module2 = {
           "code": "function User(props) {\nreturn <h2>{props.name}</h2>;\n}\nfunction User({ name }) {\nreturn <h2>{name}</h2>;\n}\ncomponent, or the parent can provide a function to request a change.\nThink of props like function arguments.\nfunction add(a, b) {\n}\nfunction User({ name }) {\nreturn <h2>{name}</h2>;\n}"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "Props should not be modified by the child component. Incorrect props.name = \"Rahul\"; Do not modify props. Correct Use props as input: If the component needs to change data,...",
+        "whyItMatters": "Understanding Props are Read-Only helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m2-t16",
@@ -321,7 +471,17 @@ export const module2 = {
           "code": "function Card({ children }) {\nreturn (\n<div>\n</div>\n);\n}\nfunction App() {\nreturn (\n</Card>\n);\n}"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "React provides a special prop called: children It contains the content placed between the opening and closing component tags. Example {children} Use it: <Card> <h2>Hello</h2>...",
+        "whyItMatters": "Understanding children Prop helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m2-t17",
@@ -340,7 +500,17 @@ export const module2 = {
           "code": "function Box({ children }) {\nreturn (\n<div>\n</div>\n);\n}\nfunction App() {\nreturn (\n</Box>\n);\n}"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "<h2>{children}</h2> <Box> Hello Mitul Output: Hello Mitul",
+        "whyItMatters": "Understanding children with Text helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m2-t18",
@@ -359,7 +529,17 @@ export const module2 = {
           "code": "function Card({ children }) {\nreturn (\n<div className=\"card\">\n</div>\n);\n}\nfunction App() {\nreturn (\n<button>Buy Now</button>\n</Card>\n);\n}"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "{children} <Card> <h2>Product</h2> <p>This is a product description.</p> This makes the Card component highly reusable. 15",
+        "whyItMatters": "Understanding children with Multiple Elements helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m2-t19",
@@ -378,7 +558,17 @@ export const module2 = {
           "code": "A parent component can pass a function to a child as a prop.\nfunction Button({ onClick }) {\nreturn (\n<button onClick={onClick}>\n</button>\n);\n}\nfunction App() {\nfunction handleClick() {\n}\nreturn (\n<Button onClick={handleClick} />\n);\n}"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "Example Click Me alert(\"Button clicked\"); Data flow: App ↓ handleClick function ↓ Button ↓ button click ↓ handleClick()",
+        "whyItMatters": "Understanding Passing Functions as Props helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m2-t20",
@@ -397,7 +587,17 @@ export const module2 = {
           "code": "Sometimes we want the child to call a function with a value.\nfunction UserButton({ onSelect }) {\nreturn (\n<button onClick={() => onSelect(\"Mitul\")}>\n</button>\n);\n}\nfunction App() {\nfunction handleUser(name) {\n}\nreturn (\n);\n}"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "Select User 16 console.log(name); <UserButton onSelect={handleUser} /> Output after clicking: Mitul",
+        "whyItMatters": "Understanding Passing Function with Arguments helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m2-t21",
@@ -416,7 +616,17 @@ export const module2 = {
           "code": "function executes"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "It allows a child component to communicate an action back to the parent. Example: Parent ↓ passes function ↓ Child ↓ user clicks button ↓ ↓ Parent handles action This is...",
+        "whyItMatters": "Understanding Why Pass Functions as Props? helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m2-t22",
@@ -435,7 +645,17 @@ export const module2 = {
           "code": "function App() {\nconst user = {\n};\nreturn <Dashboard user={user} />;\n}\nfunction Dashboard({ user }) {\nreturn <Layout user={user} />;\n}\nfunction Layout({ user }) {\nreturn <Profile user={user} />;\n}\nfunction Profile({ user }) {\nreturn <h2>{user.name}</h2>;\n}"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "Prop drilling happens when data needs to pass through multiple components even though some middle components don't actually need the data. Example: App ↓ user Dashboard ↓...",
+        "whyItMatters": "Understanding Prop Drilling helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m2-t23",
@@ -454,7 +674,17 @@ export const module2 = {
           "code": null
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "Small applications may not have a problem. But in large applications: App ↓ Component A ↓ Component B ↓ Component C ↓ Component D ↓ Component E Passing the same props through...",
+        "whyItMatters": "Understanding Why is Prop Drilling a Problem? helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m2-t24",
@@ -473,7 +703,17 @@ export const module2 = {
           "code": "npm install prop-types\nimport PropTypes from \"prop-types\";\nfunction User({ name, age }) {\nreturn (\n<div>\n</div>\n);\n}\n};"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "PropTypes is a development-time tool used to describe the expected types of props. 19 It can help catch incorrect prop types during development. Install it if needed: Example...",
+        "whyItMatters": "Understanding PropTypes — Introduction helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m2-t25",
@@ -492,7 +732,17 @@ export const module2 = {
           "code": "};"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "PropTypes.string PropTypes.number PropTypes.bool PropTypes.array PropTypes.object PropTypes.func 20 PropTypes.node PropTypes.element Example User.propTypes = { name:...",
+        "whyItMatters": "Understanding Common PropTypes helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m2-t26",
@@ -511,7 +761,17 @@ export const module2 = {
           "code": "};"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "You can mark a prop as required using: .isRequired Example: User.propTypes = { name: PropTypes.string.isRequired, age: PropTypes.number.isRequired Now name and age are...",
+        "whyItMatters": "Understanding Required Props helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m2-t27",
@@ -530,7 +790,17 @@ export const module2 = {
           "code": "import PropTypes from \"prop-types\";\nfunction UserCard({\n}) {\nreturn (\n<div className=\"card\">\n<button onClick={() => onSelect(name)}>\n</button>\n</div>\n);\n}\n};\nfunction App() {\nfunction handleSelect(name) {\n}\nreturn (\n</UserCard>\n);\n}\nexport default App;"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "name, age = 18, role = \"Student\", children, onSelect 21 <h2>{name}</h2> <p>Age: {age}</p> <p>Role: {role}</p> {children} Select UserCard.propTypes = { name:...",
+        "whyItMatters": "Understanding Complete Components + Props Example helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m2-t28",
@@ -549,7 +819,17 @@ export const module2 = {
           "code": null
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "A React application can be structured like this: App │ ├── Navbar 22 │ ├── Hero │ ├── UserSection │ ├── UserCard │ ├── UserCard │ └── UserCard │ ├── ProductSection │ ├──...",
+        "whyItMatters": "Understanding Complete Component Structure helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m2-t29",
@@ -568,7 +848,17 @@ export const module2 = {
           "code": "function ProductCard({\n}) {\nreturn (\n<div className=\"product-card\">\n<button onClick={() => onBuy(name)}>\n</button>\n</div>\n);\n}\nexport default ProductCard;\nimport ProductCard from \"./ProductCard\";\nfunction App() {\nfunction handleBuy(productName) {\n}\nreturn (\n<div>\n</div>\n);\n}\nexport default App;"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "ProductCard.jsx name, price, image, onBuy <img src={image} alt={name} /> <h2>{name}</h2> <p>₹{price}</p> Buy Now 23 App.jsx console.log(\"Buying:\", productName); <ProductCard...",
+        "whyItMatters": "Understanding Real-World Example — Product Card helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m2-t30",
@@ -587,7 +877,17 @@ export const module2 = {
           "code": null
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "Component ↓ Reusable UI Props ↓ Data passed into that UI Example: <ProductCard name=\"Laptop\" 24 price={50000} /> Here: ProductCard → Component name → Prop price → Prop",
+        "whyItMatters": "Understanding Important Difference: Component vs Props helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m2-t31",
@@ -606,7 +906,17 @@ export const module2 = {
           "code": "function App() {\nconst name = \"Mitul\";\nreturn <User name={name} />;\n}"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "PROPS ↓ Passed from parent ↓ Read-only inside child STATE ↓ Data managed by a component ↓ Can change through React state updates Example: Here name is passed as a prop. State...",
+        "whyItMatters": "Understanding Important Difference: Props vs State helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m2-t32",
@@ -625,7 +935,17 @@ export const module2 = {
           "code": "function userCard() {\nreturn <div>User</div>;\n}\nfunction UserCard() {\nreturn <div>User</div>;\n}\nfunction User({ name }) {\n}\nMistake 4 — Calling a function immediately\n<button onClick={handleClick()}>\n</button>\n<button onClick={handleClick}>\n</button>\n<button onClick={() => handleClick(\"Mitul\")}>\n</button>"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "Mistake 1 — Lowercase component name Prefer: Mistake 2 — Forgetting {} for JavaScript expressions Incorrect: <p>Age: age</p> Correct: <p>Age: {age}</p> Mistake 3 — Modifying...",
+        "whyItMatters": "Understanding Common Mistakes helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m2-t33",
@@ -644,7 +964,17 @@ export const module2 = {
           "code": "function App() {\nconst username = \"Mitul\";\nreturn <Profile name={username} />;\n}\nfunction Profile({ name }) {\nreturn <h2>{name}</h2>;\n}"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "The common direction of data flow is: Parent ↓ Props ↓ Child Example: Data flow: 27 App ↓ name ↓ Profile This is called one-way data flow.",
+        "whyItMatters": "Understanding Data Flow in React helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     }
   ],
   "questions": [

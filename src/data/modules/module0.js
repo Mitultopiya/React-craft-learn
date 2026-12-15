@@ -1,4 +1,4 @@
-// Module 0 extracted from 0.pdf (54 dropdown topics) — Easy to edit!
+// Module 0 course content with topic-specific learning guides.
 export const module0 = {
   "id": "m0",
   "number": 0,
@@ -36,6 +36,16 @@ export const module0 = {
         "title": "Using || instead of ?? when 0 is valid",
         "brokenCode": "const discount = 0;\nconst finalDiscount = discount || 10; // BUG: returns 10!",
         "fixedCode": "const discount = 0;\nconst finalDiscount = discount ?? 10; // FIX: returns 0"
+      },
+      "learningGuide": {
+        "overview": "What is React? React is a JavaScript library for building user interfaces. React is especially useful for building interactive web applications where the UI changes based on...",
+        "whyItMatters": "Understanding Introduction to React helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
       }
     },
     {
@@ -55,7 +65,17 @@ export const module0 = {
           "code": null
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "React is popular because it provides a component-based and declarative approach to building UIs. Three important concepts are: Virtual DOM Component-Based Architecture...",
+        "whyItMatters": "Understanding Why React? helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m0-t3",
@@ -74,7 +94,17 @@ export const module0 = {
           "code": "<div>\n<button>Login</button>\n</div>\nfunction Counter() {\nreturn <h1>10</h1>;\n}\nfunction Counter() {\nreturn <h1>11</h1>;\n}"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "What is DOM? DOM means: Document Object Model When the browser loads HTML, it creates a representation of the document. Example: <h1>Hello</h1> Conceptually: div ├── h1 └──...",
+        "whyItMatters": "Understanding Virtual DOM helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m0-t4",
@@ -93,7 +123,17 @@ export const module0 = {
           "code": "function Navbar() {\nreturn <nav>My Website</nav>;\n}\nfunction Footer() {\nreturn <footer>Copyright 2026</footer>;\n}\nfunction App() {\nreturn (\n</main>\n</>\n);\n}\nexport default App;"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "React applications are divided into reusable components. Example: App │ ├── Navbar ├── Hero ├── About ├── ProductList │ ├── ProductCard │ ├── ProductCard │ └── ProductCard...",
+        "whyItMatters": "Understanding Component-Based Architecture helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m0-t5",
@@ -112,7 +152,17 @@ export const module0 = {
           "code": "Describe what the UI should look like, and let React handle the UI updates.\nfunction App() {\nconst isLoggedIn = true;\nreturn (\n<div>\n</div>\n);\n}"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "React follows a declarative approach. Declarative means: Example: {isLoggedIn ? ( • • • • • 5 <h1>Dashboard</h1> ) : ( <h1>Please Login</h1> )} You describe: If logged in ↓...",
+        "whyItMatters": "Understanding Declarative UI helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m0-t6",
@@ -131,7 +181,17 @@ export const module0 = {
           "code": null
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "Library A library provides functionality that your application can use. You generally decide how to structure your application and when to use the library. Examples: React...",
+        "whyItMatters": "Understanding Library vs Framework helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m0-t7",
@@ -150,7 +210,17 @@ export const module0 = {
           "code": null
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "SPA SPA means: Single Page Application The application can dynamically update its UI without requesting an entirely new HTML document for every navigation. Example: / ├──...",
+        "whyItMatters": "Understanding SPA vs MPA helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m0-t8",
@@ -169,7 +239,17 @@ export const module0 = {
           "code": null
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "MPA means: Multi Page Application Different pages are generally delivered as separate document responses. Example: Home ↓ Server Request ↓ New HTML Document Products ↓ Server...",
+        "whyItMatters": "Understanding MPA helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m0-t9",
@@ -188,7 +268,17 @@ export const module0 = {
           "code": null
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "Feature SPA MPA Full document navigation Less frequent Common UI updates Dynamic New page/document User experience App-like Traditional Routing Often client-side Often...",
+        "whyItMatters": "Understanding SPA vs MPA helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m0-t10",
@@ -207,7 +297,17 @@ export const module0 = {
           "code": null
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "Before working with modern React tooling, you need Node.js. Node.js is a JavaScript runtime that allows JavaScript to run outside the browser. Check your version: node -v...",
+        "whyItMatters": "Understanding Node.js helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m0-t11",
@@ -226,7 +326,17 @@ export const module0 = {
           "code": "npm stands for:\nnpm install\nnpm install axios\nnpm run dev"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "Node Package Manager It is used to: Install packages Manage dependencies Run project scripts Manage JavaScript projects Example: Install a package: • • • • 9 Run a script:",
+        "whyItMatters": "Understanding npm helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m0-t12",
@@ -245,7 +355,17 @@ export const module0 = {
           "code": "npx create-react-app my-app"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "Create React App Create React App was historically a common tool for starting React applications. The traditional command was: For new React projects, modern tooling such as...",
+        "whyItMatters": "Understanding Vite vs Create React App helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m0-t13",
@@ -264,7 +384,17 @@ export const module0 = {
           "code": null
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "Vite is a modern frontend build tool that can be used to create React projects. It provides a fast development experience with features such as: Fast startup Development...",
+        "whyItMatters": "Understanding Vite helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m0-t14",
@@ -283,7 +413,17 @@ export const module0 = {
           "code": "npm create vite@latest\nnpm create vite@latest my-react-app -- --template react\nnpm install\nnpm run dev"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "Run: You can then select: • • • • • 10 Project Name ↓ my-react-app Framework ↓ React Variant ↓ JavaScript Or use the direct command: Then: cd my-react-app Install...",
+        "whyItMatters": "Understanding Create a React Project with Vite helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m0-t15",
@@ -302,7 +442,17 @@ export const module0 = {
           "code": null
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "A typical Vite React project looks like: my-react-app/ │ ├── node_modules/ ├── public/ │ 11 ├── src/ │ ├── assets/ │ ├── App.css │ ├── App.jsx │ ├── index.css │ └── main.jsx...",
+        "whyItMatters": "Understanding React Project Folder Structure helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m0-t16",
@@ -321,7 +471,17 @@ export const module0 = {
           "code": "function App() {\nreturn (\n);\n}\nexport default App;\nimport { StrictMode } from \"react\";\nimport { createRoot } from \"react-dom/client\";\nimport App from \"./App.jsx\";\n</StrictMode>\n);"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "src/ Most application code goes inside: src/ Example: src/ ├── components/ ├── pages/ ├── assets/ ├── App.jsx └── main.jsx App.jsx The main application component commonly...",
+        "whyItMatters": "Understanding Important Files helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m0-t17",
@@ -340,7 +500,17 @@ export const module0 = {
           "code": "<div id=\"root\"></div>"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "Vite provides an HTML entry point containing the root element. React renders the application inside this element. HTML │ └── #root │ └── React Application",
+        "whyItMatters": "Understanding index.html helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m0-t18",
@@ -359,7 +529,17 @@ export const module0 = {
           "code": "}\n}\n}\n}"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "package.json contains project information, dependencies, and scripts. 13 Example: { \"scripts\": { \"dev\": \"vite\", \"build\": \"vite build\", \"preview\": \"vite preview\" Dependencies...",
+        "whyItMatters": "Understanding package.json helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m0-t19",
@@ -378,7 +558,17 @@ export const module0 = {
           "code": "npm run dev"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "Inside the project: Example terminal output: VITE ready Local: http://localhost:5173/ Open the local URL in your browser.",
+        "whyItMatters": "Understanding Running the Development Server helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m0-t20",
@@ -397,7 +587,17 @@ export const module0 = {
           "code": null
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "Before learning React, you should understand modern JavaScript. Important concepts: Arrow Functions Destructuring 14 Spread Rest Modules Array Methods Optional Chaining...",
+        "whyItMatters": "Understanding ES6+ Prerequisites helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m0-t21",
@@ -416,7 +616,17 @@ export const module0 = {
           "code": "function add(a, b) {\n}\nconst add = (a, b) => {\n};\nconst add = (a, b) => a + b;\nconst square = number => number * number;\nproducts.map(product => (\n<div>{product.name}</div>"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "Traditional function: return a + b; Arrow function: return a + b; Short form: Example: console.log(square(5)); Output: 25 Arrow functions are heavily used in React. Example:...",
+        "whyItMatters": "Understanding Arrow Functions helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m0-t22",
@@ -435,7 +645,17 @@ export const module0 = {
           "code": "const user = {\n};\nconst { name, age, city } = user;\nfunction UserCard({ name, age }) {\nreturn (\n<div>\n</div>\n);\n}"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "Example: name: \"Mitul\", age: 25, city: \"Surat\" console.log(name); console.log(age); console.log(city); Output: Mitul 25 Surat React uses destructuring frequently with props....",
+        "whyItMatters": "Understanding Object Destructuring helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m0-t23",
@@ -454,7 +674,17 @@ export const module0 = {
           "code": "const colors = [\"Red\", \"Blue\", \"Green\"];\nconst [first, second, third] = colors;"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "console.log(first); console.log(second); console.log(third); Output: Red Blue Green",
+        "whyItMatters": "Understanding Array Destructuring helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m0-t24",
@@ -473,7 +703,17 @@ export const module0 = {
           "code": "const numbers = [1, 2, 3];\nconst newNumbers = [...numbers, 4, 5];\nconst user = {\n};\nconst updatedUser = {\n};\n}"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "Spread uses: ... It expands values. Array console.log(newNumbers); Output: [1, 2, 3, 4, 5] Object name: \"Mitul\", 17 age: 25 ...user, age: 26 Result: { name: \"Mitul\", age: 26...",
+        "whyItMatters": "Understanding Spread Operator helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m0-t25",
@@ -492,7 +732,17 @@ export const module0 = {
           "code": "function total(...numbers) {\n(sum, number) => sum + number,\n);\n}"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "Rest parameters collect multiple arguments into an array. return numbers.reduce( 0 console.log(total(10, 20, 30)); Output: 60 Remember Spread → Expand Rest → Collect 18",
+        "whyItMatters": "Understanding Rest Parameters helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m0-t26",
@@ -511,7 +761,17 @@ export const module0 = {
           "code": null
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "Modules allow code to be divided into multiple files. Example: src/ ├── App.jsx ├── calculator.js └── utils.js",
+        "whyItMatters": "Understanding JavaScript Modules helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m0-t27",
@@ -530,7 +790,17 @@ export const module0 = {
           "code": "export const add = (a, b) => a + b;\nexport const subtract = (a, b) => a - b;\nimport { add, subtract } from \"./calculator.js\";"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "calculator.js Import: Use: console.log(add(10, 5)); console.log(subtract(10, 5));",
+        "whyItMatters": "Understanding Named Export helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m0-t28",
@@ -549,7 +819,17 @@ export const module0 = {
           "code": "function greet() {\n}\nexport default greet;\nimport greet from \"./greet.js\";\nimport welcome from \"./greet.js\";"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "greet.js return \"Hello\"; Import: 19 Default imports can use another local name:",
+        "whyItMatters": "Understanding Default Export helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m0-t29",
@@ -568,7 +848,17 @@ export const module0 = {
           "code": "You can import components:\nimport Navbar from \"./components/Navbar\";\nimport Footer from \"./components/Footer\";"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "Large React applications contain many components. Example: src/ │ ├── components/ │ ├── Navbar.jsx │ ├── Footer.jsx │ └── ProductCard.jsx │ ├── pages/ │ ├── Home.jsx │ ├──...",
+        "whyItMatters": "Understanding Why Modules Matter in React helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m0-t30",
@@ -587,7 +877,17 @@ export const module0 = {
           "code": "const numbers = [1, 2, 3, 4];\nconst doubled = numbers.map(\nnumber => number * 2\n);\nconst products = [\n];\nfunction ProductList() {\nreturn (\n<div>\n{products.map(product => (\n<div key={product.id}>\n</div>\n</div>\n);\n}"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "map() creates a new array by transforming each item. 20 console.log(doubled); Output: [2, 4, 6, 8] React Example { id: 1, name: \"Laptop\" }, { id: 2, name: \"Mouse\" }, { id: 3,...",
+        "whyItMatters": "Understanding map() helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m0-t31",
@@ -606,7 +906,17 @@ export const module0 = {
           "code": "const numbers = [1, 2, 3, 4, 5, 6];\nconst evenNumbers = numbers.filter(\nnumber => number % 2 === 0\n);\nconst products = [\n];\nconst expensiveProducts = products.filter(\nproduct => product.price > 5000\n);"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "filter() creates a new array containing matching elements. console.log(evenNumbers); Output: [2, 4, 6] 21 Product example: { name: \"Laptop\", price: 80000 }, { name: \"Mouse\",...",
+        "whyItMatters": "Understanding filter() helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m0-t32",
@@ -625,7 +935,17 @@ export const module0 = {
           "code": "const prices = [100, 200, 300];\nconst total = prices.reduce(\n(sum, price) => sum + price,\n);"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "reduce() combines array values into a single result. 0 console.log(total); Output: 600",
+        "whyItMatters": "Understanding reduce() helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m0-t33",
@@ -644,7 +964,17 @@ export const module0 = {
           "code": null
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "Method Purpose Result map() Transform New array filter() Select New array reduce() Combine Usually one value Easy memory: 22 map → Change filter → Select reduce → Combine",
+        "whyItMatters": "Understanding map vs filter vs reduce helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m0-t34",
@@ -663,7 +993,17 @@ export const module0 = {
           "code": "const user = {\n}\n};\nconst user = {\n};"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "Optional chaining allows you to safely access nested properties when an intermediate value may be null or undefined . Example: name: \"Mitul\", address: { city: \"Surat\"...",
+        "whyItMatters": "Understanding Optional Chaining ?. helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m0-t35",
@@ -682,7 +1022,17 @@ export const module0 = {
           "code": "You can also use optional chaining when calling a function that may not exist.\nconst user = {\n};"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "name: \"Mitul\" user.login?.(); If login does not exist, JavaScript does not throw the same \"is not a function\" error that a direct call would.",
+        "whyItMatters": "Understanding Optional Chaining with Functions helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m0-t36",
@@ -701,7 +1051,17 @@ export const module0 = {
           "code": "const users = [\n}\n];\nconst users = [];"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "{ name: \"Mitul\" console.log(users[0]?.name); Output: Mitul 24 If there is no first element: console.log(users[0]?.name); Result: undefined",
+        "whyItMatters": "Understanding Optional Chaining with Arrays helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m0-t37",
@@ -720,7 +1080,17 @@ export const module0 = {
           "code": "const username = null;\nconst name = username ?? \"Guest\";\nconst count = 0;\nconst count = 0;"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "The nullish coalescing operator provides a fallback when the left side is: null undefined Example: console.log(name); Output: Guest 38. ?? vs || This is very important. ||...",
+        "whyItMatters": "Understanding Nullish Coalescing ?? helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m0-t39",
@@ -739,7 +1109,17 @@ export const module0 = {
           "code": "const user = {\n}\n};\nconst username =\nconst user = {};\nconst username ="
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "These are frequently used together. profile: { name: \"Mitul\" 26 user.profile?.name ?? \"Guest\"; console.log(username); Output: Mitul If the profile is missing:...",
+        "whyItMatters": "Understanding Optional Chaining + Nullish Coalescing helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m0-t40",
@@ -758,7 +1138,17 @@ export const module0 = {
           "code": null
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "Modern React applications frequently communicate with APIs. API requests are asynchronous. A Promise represents the eventual result of an asynchronous operation. A Promise...",
+        "whyItMatters": "Understanding Promises helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m0-t41",
@@ -777,7 +1167,17 @@ export const module0 = {
           "code": "const promise = new Promise((resolve, reject) => {\nconst success = true;\n} else {\n}\n});\n.then(result => {\n})\n.catch(error => {\n});\nconst getData = new Promise(resolve => {\nsetTimeout(() => {\n}, 2000);\n});\n.then(data => {\n})\n.catch(error => {\n});"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "if (success) { resolve(\"Data loaded\"); reject(\"Something went wrong\"); Consume it with: promise console.log(result); console.log(error); 42. .then() and .catch() Example:...",
+        "whyItMatters": "Understanding Basic Promise helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m0-t43",
@@ -796,7 +1196,17 @@ export const module0 = {
           "code": null
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "React applications frequently request data from: Backend API Database API Authentication API Payment API Third-party API Example: React ↓ API Request ↓ Server ↓ Database ↓...",
+        "whyItMatters": "Understanding Why Promises Matter in React helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m0-t44",
@@ -815,7 +1225,17 @@ export const module0 = {
           "code": "function getData() {\n}\nasync function loadData() {\nconst result = await getData();\n}"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "async/await provides another syntax for working with Promises. Example: 29 return Promise.resolve(\"Data received\"); console.log(result); loadData(); Output: Data received",
+        "whyItMatters": "Understanding async/await helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m0-t45",
@@ -834,7 +1254,17 @@ export const module0 = {
           "code": "An async  function always returns a Promise.\nasync function hello() {\n}\nhello().then(result => {\n});"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "return \"Hello\"; Conceptually: async function ↓ returns Promise You can use: console.log(result);",
+        "whyItMatters": "Understanding async helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m0-t46",
@@ -853,7 +1283,17 @@ export const module0 = {
           "code": "function getUser() {\nreturn new Promise(resolve => {\nsetTimeout(() => {\n});\n}, 1000);\n});\n}\nasync function loadUser() {\nconst user = await getUser();\n}\n}"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "await waits for a Promise to settle inside an async function. 30 Example: resolve({ name: \"Mitul\", age: 25 console.log(user); loadUser(); Output after the Promise resolves: {...",
+        "whyItMatters": "Understanding await helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m0-t47",
@@ -872,7 +1312,17 @@ export const module0 = {
           "code": "async function loadData() {\nconst response = await fetch(\n);\nconst data = await response.json();\n} catch (error) {\n}\n}"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "Use try...catch . try { \"https://example.com/api/users\" console.log(data); console.log(\"Error:\", error); 31 Concept: try ↓ API request ↓ Success → continue Error ↓ catch",
+        "whyItMatters": "Understanding Error Handling with async/await helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m0-t48",
@@ -891,7 +1341,17 @@ export const module0 = {
           "code": "async function getUsers() {\nconst response = await fetch(\n);\nconst users = await response.json();\n} catch (error) {\n}\n}"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "A common API pattern: try { \"https://example.com/api/users\" console.log(users); console.error(error); The flow is: fetch() ↓ Promise<Response> ↓ await ↓ response.json() ↓...",
+        "whyItMatters": "Understanding fetch()  + async/await helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m0-t49",
@@ -910,7 +1370,17 @@ export const module0 = {
           "code": ".then(user => {\n})\n.catch(error => {\n});\nasync function loadUser() {\nconst user = await getUser();\n} catch (error) {\n}\n}"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "Promise Syntax async/await .then() await .catch() try...catch Chain-based More sequential-looking Useful Useful Both work with Promises async/await is Promise-based Example:...",
+        "whyItMatters": "Understanding Promise vs async/await helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m0-t50",
@@ -929,7 +1399,17 @@ export const module0 = {
           "code": "const response = await fetch(\"/api/products\");\nconst products = await response.json();\nproducts.map(product => ("
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "A common React application flow will eventually look like: 33 React Component ↓ API Request ↓ Backend ↓ Database ↓ API Response ↓ State Update ↓ React Re-renders ↓ Updated UI...",
+        "whyItMatters": "Understanding React + API Concept helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m0-t51",
@@ -948,7 +1428,17 @@ export const module0 = {
           "code": "function ProductList() {\nconst products = [\n},\n}\n];\nreturn (\n<div>\n{products.map(product => (\n<div key={product.id}>\n</div>\n</div>\n);\n}\nexport default ProductList;"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "{ id: 1, name: \"Laptop\", price: 80000 { id: 2, name: \"Mouse\", 34 price: 1200 <h2>{product.name}</h2> <p>₹{product.price}</p> ))} This small example already uses: React...",
+        "whyItMatters": "Understanding Complete Prerequisite Example helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m0-t52",
@@ -967,7 +1457,17 @@ export const module0 = {
           "code": "const response = {\n}\n}\n};\nconst name ="
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "Imagine an API returns: user: { profile: { name: \"Mitul\" You can safely access: 35 response.user?.profile?.name ?? \"Guest\"; console.log(name); Output: Mitul This...",
+        "whyItMatters": "Understanding API Data Example helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m0-t53",
@@ -986,7 +1486,17 @@ export const module0 = {
           "code": "const add = (a, b) => a + b;\nconst { name } = user;\nconst newUser = {\n};\nfunction test(...values) {}\nexport const add = () => {};\nimport { add } from \"./utils\";\nexport default App;\nimport App from \"./App\";\nitems.map(item => item);\nitems.filter(item => condition);\nitems.reduce((total, item) => total + item, 0);\nasync function load() {\nconst data = await getData();\n} catch (error) {\n}\n}"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "Arrow Function Destructuring Spread ...user Rest 36 Named Export Named Import Default Export Default Import map filter reduce Optional Chaining user?.profile?.name Nullish...",
+        "whyItMatters": "Understanding Important React Prerequisite Cheat Sheet helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m0-t54",
@@ -1005,7 +1515,17 @@ export const module0 = {
           "code": "const products = [\n},\n},\n}\n];\nconst user = {\n}\n};\nCreate a function that returns a Promise.\nfunction getProducts() {\nreturn new Promise(resolve => {\nsetTimeout(() => {\n}, 2000);\n});\n}"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "Task 1 – React Setup Create a React project using Vite. Project name: react-learning Requirements: React JavaScript Vite Run the development server and display: Welcome to...",
+        "whyItMatters": "Understanding Practice Tasks helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m0-t55",
@@ -1024,7 +1544,17 @@ export const module0 = {
           "code": "const products = [\n},\n},\n},\n}\n];\nfunction getProducts() {\nreturn new Promise(resolve => {\nsetTimeout(() => {\n}, 1000);\n});\n}\nasync function loadProducts() {\nconst data = await getProducts();\n} catch (error) {\n}\n}"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "🛍️ React Product Dashboard Create a basic React product dashboard. Requirements Use Vite + React. Create: App │ ├── Navbar ├── ProductList ├── ProductCard └── Footer Product...",
+        "whyItMatters": "Understanding Final Mini Project helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m0-t56",
@@ -1043,7 +1573,17 @@ export const module0 = {
           "code": null
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "After completing this module, you should be able to: Explain what React is. Explain why React is used. Understand the Virtual DOM concept. Understand component-based...",
+        "whyItMatters": "Understanding Final Learning Outcome helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     }
   ],
   "questions": [

@@ -1,4 +1,4 @@
-// Module 3 extracted from 3.pdf (15 dropdown topics) — Easy to edit!
+// Module 3 course content with topic-specific learning guides.
 export const module3 = {
   "id": "m3",
   "number": 3,
@@ -36,6 +36,16 @@ export const module3 = {
         "title": "Mutating state array/object directly",
         "brokenCode": "items.push('New');\nsetItems(items); // BUG: same reference, no re-render!",
         "fixedCode": "setItems(prev => [...prev, 'New']); // FIX: new array reference"
+      },
+      "learningGuide": {
+        "overview": "State is data that a React component remembers and can update over time. State allows a component to change what it displays when a user interacts with it. For example: A...",
+        "whyItMatters": "Understanding What Is State? helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
       }
     },
     {
@@ -55,7 +65,17 @@ export const module3 = {
           "code": "function Welcome({ name }) {\nreturn <h2>Hello, {name}!</h2>;\n}\nfunction App() {\nreturn <Welcome name=\"Mitul\" />;\n}\nexport default App;\nimport { useState } from \"react\";\nfunction Toggle() {\nconst [isVisible, setIsVisible] = useState(true);\nreturn (\n<div>\n<button onClick={() => setIsVisible(!isVisible)}>\n</button>\n</div>\n);\n}\nexport default Toggle;"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "Props and state both hold data, but they serve different purposes. Props State Passed from a parent component Managed by the component that declares it Read-only to the...",
+        "whyItMatters": "Understanding Props vs State helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m3-t3",
@@ -74,7 +94,17 @@ export const module3 = {
           "code": "useState()  is a React Hook used to add state to a functional component.\nconst [state, setState] = useState(initialValue);\nsetState  — the function used to request a state update.\nimport { useState } from \"react\";\nfunction App() {\nconst [name, setName] = useState(\"Mitul\");\nreturn (\n<div>\n<button onClick={() => setName(\"Rahul\")}>\n</button>\n</div>\n);\n}\nexport default App;\nconst [name, setName] = useState(\"Mitul\");\nconst [age, setAge] = useState(24);\nconst [isActive, setIsActive] = useState(true);\nconst [items, setItems] = useState([]);\nconst [user, setUser] = useState({});\nCall useState()  at the top level of a function component or a custom Hook."
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "Syntax state — the current state value for this render. initialValue — the initial value used when the component is initialized. Example <h2>{name}</h2> Change Name...",
+        "whyItMatters": "Understanding What Is useState()? helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m3-t4",
@@ -93,7 +123,17 @@ export const module3 = {
           "code": "Use the setter function returned by useState()  to update state.\nimport { useState } from \"react\";\nfunction Counter() {\nconst [count, setCount] = useState(0);\nreturn (\n<div>\n<button onClick={() => setCount(count + 1)}>\n</button>\n<button onClick={() => setCount(count - 1)}>\n</button>\n<button onClick={() => setCount(0)}>\n</button>\n</div>\n);\n}\nexport default Counter;\nconst [count, setCount] = useState(0);\nfunction handleClick() {\n}"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "Example — Counter <h2>Count: {count}</h2> Increase Decrease Reset What Happens? React renders the component with count = 0 . The user clicks Increase. setCount(1) requests an...",
+        "whyItMatters": "Understanding Updating State helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m3-t5",
@@ -112,7 +152,17 @@ export const module3 = {
           "code": "setState(previousState => newState);\nimport { useState } from \"react\";\nfunction Counter() {\nconst [count, setCount] = useState(0);\nfunction increase() {\nsetCount(prev => prev + 1);\n}\nreturn (\n<div>\n<button onClick={increase}>Increase</button>\n</div>\n);\n}\nexport default Counter;\nfunction handleClick() {\n}\nfunction handleClick() {\nsetCount(prev => prev + 1);\nsetCount(prev => prev + 1);\nsetCount(prev => prev + 1);\n}"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "Sometimes the next state depends on the previous state. In these situations, use a functional update. Syntax Example <h2>{count}</h2> 4. 5. 5 Here, prev represents the...",
+        "whyItMatters": "Understanding Functional State Updates — prev => prev + 1 helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m3-t6",
@@ -131,7 +181,17 @@ export const module3 = {
           "code": "React supports lazy initialization, where you pass a function to useState() .\nconst [count, setCount] = useState(0);\nimport { useState } from \"react\";\nfunction App() {\nconst [count, setCount] = useState(() => {\n});\nreturn (\n<div>\n<button onClick={() => setCount(prev => prev + 1)}>\n</button>\n</div>\n);\n}\nexport default App;\nuseState(100);\nuseState(() => 100);\nPasses an initializer function that returns the initial value.\nimport { useState } from \"react\";\nfunction calculateInitialValue() {\n}\nfunction App() {\nconst [total, setTotal] = useState(calculateInitialValue);\nreturn <h2>Total: {total}</h2>;\n}\nexport default App;"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "Sometimes calculating the initial state takes time or requires unnecessary work. • • • 6 React calls this initializer when the component is initialized, rather than on every...",
+        "whyItMatters": "Understanding Lazy Initial State helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m3-t7",
@@ -150,7 +210,17 @@ export const module3 = {
           "code": "import { useState } from \"react\";\nfunction Profile() {\nconst [user, setUser] = useState({\n});\nreturn (\n<div>\n<button\nonClick={() =>\nsetUser(prev => ({\n}))\n}\n</button>\n</div>\n);\n}\nexport default Profile;\nsetUser(prev => ({\n}));"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "You can store related data together in an object. Example name: \"Mitul\", age: 24, city: \"Ahmedabad\" <h2>{user.name}</h2> <p>Age: {user.age}</p> <p>City: {user.city}</p>...",
+        "whyItMatters": "Understanding State with Objects helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m3-t8",
@@ -169,7 +239,17 @@ export const module3 = {
           "code": "import { useState } from \"react\";\nfunction TodoList() {\nconst [todos, setTodos] = useState([\"Learn HTML\"]);\nfunction addTodo() {\nsetTodos(prev => [...prev, \"Learn React\"]);\n}\nreturn (\n<div>\n{todos.map((todo, index) => (\n</ul>\n<button onClick={addTodo}>Add Todo</button>\n</div>\n);\n}\nexport default TodoList;\nconst [items, setItems] = useState([\"Apple\", \"Banana\", \"Mango\"]);\nfunction removeBanana() {\nsetItems(prev => prev.filter(item => item !== \"Banana\"));\n}\nconst [items, setItems] = useState([\"Apple\", \"Banana\", \"Mango\"]);\nfunction updateBanana() {\nsetItems(prev =>\nprev.map(item => item === \"Banana\" ? \"Orange\" : item)\n);\n}"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "Arrays in state are useful for lists such as tasks, products, students, and notifications. Example — Adding an Item 9 <ul> <li key={`${todo}-${index}`}>{todo}</li> ))} The...",
+        "whyItMatters": "Understanding State with Arrays helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m3-t9",
@@ -188,7 +268,17 @@ export const module3 = {
           "code": "setUser(prev => ({\n}));\nsetItems(prev => [...prev, \"React\"]);\nAdd to an array setItems(prev => [...prev, item])\nRemove from an array setItems(prev => prev.filter(...))\nUpdate an array item setItems(prev => prev.map(...))\nAdd/update object properties setUser(prev => ({ ...prev, name: \"Rahul\" }))\nsetUser(prev => ({\n}\n}));"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "Immutability means avoiding direct changes to existing state objects and arrays. Instead, create a new object or array and pass it to the setter. Incorrect — Mutating an...",
+        "whyItMatters": "Understanding Immutability Rules helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m3-t10",
@@ -207,7 +297,17 @@ export const module3 = {
           "code": "import { useState } from \"react\";\nfunction App() {\nconst [count, setCount] = useState(0);\nconst [name, setName] = useState(\"Mitul\");\nfunction handleClick() {\nsetCount(prev => prev + 1);\n}\nreturn (\n<div>\n<button onClick={handleClick}>Update Both</button>\n</div>\n);\n}\nexport default App;"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "Batching means React groups multiple state updates together to reduce unnecessary renders. Example setName(\"Rahul\"); <h2>Count: {count}</h2> <h2>Name: {name}</h2> 12 React...",
+        "whyItMatters": "Understanding Batching of State Updates helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m3-t11",
@@ -226,7 +326,17 @@ export const module3 = {
           "code": "import { useState } from \"react\";\nfunction Counter() {\nconst [count, setCount] = useState(0);\nfunction increaseThreeTimes() {\n}\nreturn (\n<div>\n<button onClick={increaseThreeTimes}>\n</button>\n</div>\n);\n}\nexport default Counter;\nfunction increaseThreeTimes() {\nsetCount(prev => prev + 1);\nsetCount(prev => prev + 1);\nsetCount(prev => prev + 1);\n}\nfunction handleClick() {\nsetTimeout(() => {\n}, 1000);\n}\nfunction handleClick() {\nsetTimeout(() => {\nsetCount(prev => prev + 1);\n}, 1000);\n}"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "A stale state issue occurs when a callback uses a state value captured by an older render. Example setCount(count + 1); setCount(count + 1); setCount(count + 1);...",
+        "whyItMatters": "Understanding Stale State in Closures helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m3-t12",
@@ -245,7 +355,17 @@ export const module3 = {
           "code": "Stored state is data you explicitly keep using useState() .\nimport { useState } from \"react\";\nfunction Cart() {\nconst [price, setPrice] = useState(100);\nconst [quantity, setQuantity] = useState(2);\nconst total = price * quantity;\nreturn (\n<div>\n<button onClick={() => setQuantity(prev => prev + 1)}>\n</button>\n</div>\n);\n}\nexport default Cart;"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "Derived state is a value you calculate from props or existing state. 14 Example — Avoid Unnecessary State <p>Price: {price}</p> <p>Quantity: {quantity}</p> <p>Total:...",
+        "whyItMatters": "Understanding Derived State vs Stored State helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m3-t13",
@@ -264,7 +384,17 @@ export const module3 = {
           "code": "import { useState } from \"react\";\nfunction TemperatureInput({ temperature, onTemperatureChange }) {\nreturn (\n<input\nonChange={event => onTemperatureChange(event.target.value)}\n);\n}\nfunction TemperatureDisplay({ temperature }) {\nreturn <h2>Temperature: {temperature}°C</h2>;\n}\nfunction App() {\nconst [temperature, setTemperature] = useState(\"25\");\nreturn (\n<div>\n</div>\n);\n}\nexport default App;"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "Lifting state up means moving shared state into the closest common parent of the components that need it. This allows multiple components to read and update the same data....",
+        "whyItMatters": "Understanding Lifting State Up helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m3-t14",
@@ -283,7 +413,17 @@ export const module3 = {
           "code": "import { useState } from \"react\";\nfunction CounterApp() {\nconst [count, setCount] = useState(0);\nconst doubledCount = count * 2;\nreturn (\n<div>\n<button onClick={() => setCount(prev => prev + 1)}>\n</button>\n<button onClick={() => setCount(prev => prev - 1)}>\n</button>\n<button onClick={() => setCount(0)}>\n</button>\n<button\nonClick={() => {\nsetCount(prev => prev + 1);\nsetCount(prev => prev + 1);\nsetCount(prev => prev + 1);\n}}\n</button>\n</div>\n);\n}\nexport default CounterApp;\nuseState()  to store the count."
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "This example combines state, functional updates, and derived values. <h1>Counter App</h1> <h2>Count: {count}</h2> <h3>Doubled: {doubledCount}</h3> Increase Decrease Reset 1....",
+        "whyItMatters": "Understanding Complete Example — Counter App helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m3-t15",
@@ -302,7 +442,17 @@ export const module3 = {
           "code": "<button onClick={setCount(count + 1)}>Increase</button>\n<button onClick={() => setCount(count + 1)}>Increase</button>\nsetUser(prev => ({\n}));\nsetUser(prev => ({\n}));\nsetItems(prev => [...prev, \"React\"]);\nsetCount(prev => prev + 1);\nsetCount(prev => prev + 1);\nsetCount(prev => prev + 1);"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "Mistake 1 — Calling the Setter Incorrectly Incorrect: This calls the setter during rendering. Correct: Mistake 2 — Directly Changing State Incorrect: user.age = 25;...",
+        "whyItMatters": "Understanding Common Mistakes helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     }
   ],
   "questions": [

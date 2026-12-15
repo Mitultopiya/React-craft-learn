@@ -1,4 +1,4 @@
-// Module 9 extracted from 9.pdf (8 dropdown topics) — Easy to edit!
+// Module 9 course content with topic-specific learning guides.
 export const module9 = {
   "id": "m9",
   "number": 9,
@@ -36,6 +36,16 @@ export const module9 = {
         "title": "Expecting UI to re-render when changing ref.current",
         "brokenCode": "const c = useRef(0);\n<button onClick={() => c.current++}>{c.current}</button> // UI stays 0!",
         "fixedCode": "const [c, setC] = useState(0); // Use state for visible UI!"
+      },
+      "learningGuide": {
+        "overview": "useRef gives you a box that React keeps for you between renders. The box is a plain object with one property, current. myRef.current // read what is inside myRef.current = 5;...",
+        "whyItMatters": "Understanding What is useRef? helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
       }
     },
     {
@@ -55,7 +65,17 @@ export const module9 = {
           "code": "1 Create a ref: const myRef = useRef(null);\nfunction Demo() {\n  const headingRef = useRef(null);\n  useEffect(() => {\n  }, []);\n  return <h1 ref={headingRef}>Hello</h1>;\n}"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "Golden rule: Do not read or write ref.current while the component is rendering. Use it inside event handlers and effects. (Setting it up once, on the first render, is the...",
+        "whyItMatters": "Understanding Holding a changing value A timer id, the previous value (section 4) helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m9-t3",
@@ -74,7 +94,17 @@ export const module9 = {
           "code": "function FocusDemo() {\n  const inputRef = useRef(null);\n  function handleClick() {\n  }\n  return (\n    <div>\n      <input ref={inputRef} />\n      <button onClick={handleClick}>Focus the input</button>\n    </div>\n  );\n}\nfunction AutoFocus() {\n  const inputRef = useRef(null);\n  useEffect(() => {\n  }, []);\n  return <input ref={inputRef} placeholder=\"Search...\" />;\n}\nfunction ScrollDemo() {\n  const bottomRef = useRef(null);\n  function goToBottom() {\n  }\n  return (\n    <div>\n      <button onClick={goToBottom}>Go to bottom</button>\n      <div style={{ height: 2000 }}>A very long page...</div>\n    </div>\n  );\n}"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "This is the most common use of useRef. Click a button, and the cursor jumps into the input. inputRef.current.focus(); Output (on screen): Page loads: the input is not focused...",
+        "whyItMatters": "Understanding Focusing an Input helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m9-t4",
@@ -93,7 +123,17 @@ export const module9 = {
           "code": "function Stopwatch() {\n  const [seconds, setSeconds] = useState(0);\n  const intervalRef = useRef(null);\n  function start() {\n    intervalRef.current = setInterval(() => {\n      setSeconds((s) => s + 1);\n    }, 1000);\n  }\n  function stop() {\n  }\n  useEffect(() => {\n    return () => clearInterval(intervalRef.current);   // clean up on unmount\n  }, []);\n  return (\n    <div>\n      <button onClick={start}>Start</button>\n      <button onClick={stop}>Stop</button>\n    </div>\n  );\n}\nWhy not a normal variable? A variable like let id = null inside the component is created again\nfunction usePrevious(value) {\n  const ref = useRef();\n  useEffect(() => {\n  }, [value]);\n}\nfunction Counter() {\n  const [count, setCount] = useState(0);\n  const previous = usePrevious(count);\n  return <button onClick={() => setCount(count + 1)}>{count}</button>;"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "A ref can also hold any value that: Needs to... Why a ref fits Survive re-renders The same box is kept every time Be changed freely You just write ref.current = ... Not be...",
+        "whyItMatters": "Understanding Storing Mutable Values (Timers, Previous Value) helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m9-t5",
@@ -112,7 +152,17 @@ export const module9 = {
           "code": "function Compare() {\n  const ref = useRef(0);\n  const [state, setState] = useState(0);\n  return (\n    <div>\n      <button onClick={() => (ref.current = ref.current + 1)}>ref +1</button>\n      <button onClick={() => setState(state + 1)}>state +1</button>\n    </div>\n  );\n}"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "useRef useState Changing it re-renders? No Yes How to change it ref.current = value (directly) setValue(value) Screen updates automatically? No Yes Safe to read during...",
+        "whyItMatters": "Understanding useRef vs useState helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m9-t6",
@@ -131,7 +181,17 @@ export const module9 = {
           "code": "Refs work on normal HTML tags like <input>. But what if the input is inside your own component,\nfunction FancyInput(props) {\n  return <input placeholder={props.placeholder} />;\n}\nfunction Form() {\n  const inputRef = useRef(null);\n  return <FancyInput ref={inputRef} />;      // does not work!\n}\nimport { forwardRef, useRef, useEffect } from \"react\";\nconst FancyInput = forwardRef(function FancyInput(props, ref) {\n  return <input ref={ref} placeholder={props.placeholder} />;\n});\nfunction Form() {\n  const inputRef = useRef(null);\n  useEffect(() => {\n  }, []);\n  return <FancyInput ref={inputRef} placeholder=\"Type here\" />;\n}\nforwardRef(function ...) Lets your component receive the ref that the parent gave\n<input ref={ref} /> Passes the ref down to the real HTML element"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "like <FancyInput />? In React 18, this does not work by default: Console (React 18): Warning: Function components cannot be given refs. Attempts to access this ref will fail....",
+        "whyItMatters": "Understanding forwardRef helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m9-t7",
@@ -150,7 +210,17 @@ export const module9 = {
           "code": "import { forwardRef, useImperativeHandle, useRef } from \"react\";\nconst SearchBox = forwardRef(function SearchBox(props, ref) {\n  const inputRef = useRef(null);\n  useImperativeHandle(ref, () => ({\n    },\n    },\n  }), []);\n  return <input ref={inputRef} defaultValue=\"hello\" />;\n});\nfunction Parent() {\n  const boxRef = useRef(null);\n  return (\n    <div>\n      <button onClick={() => boxRef.current.clear()}>Clear</button>\n      <button onClick={() => boxRef.current.focus()}>Focus</button>\n    </div>\n  );\n}\nuseImperativeHandle(ref, () => ({"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "With forwardRef alone, the parent gets the whole HTML element. That is a lot of power: the parent can change anything on it. useImperativeHandle lets the child choose exactly...",
+        "whyItMatters": "Understanding useImperativeHandle helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m9-t8",
@@ -169,7 +239,17 @@ export const module9 = {
           "code": "Good news! In React 19, a function component can receive ref as a normal prop. You do not need\n// React 19: no forwardRef needed\nfunction MyInput({ ref, ...rest }) {\n  return <input ref={ref} {...rest} />;\n}\nfunction Form() {\n  const inputRef = useRef(null);\n  useEffect(() => {\n  }, []);\n  return <MyInput ref={inputRef} placeholder=\"Type here\" />;\n}\nCode needed A wrapper function Nothing extra\nPlain function with a ref Warning, ref does not work Works\nfunction SearchBox({ ref }) {\n  const inputRef = useRef(null);\n  useImperativeHandle(ref, () => ({\n    },\n  }), []);\n  return <input ref={inputRef} defaultValue=\"hi\" />;\n}\nA ref can also be a function. React calls it when the element appears. In React 19, that function can\n<div\n  ref={(el) => {\n    return () => console.log(\"detach\");\n  }}\n</div>\nWhich React do I have? Check package.json for the react version, or print it with import { version\n} from \"react\". If you use React 18 or older, use forwardRef. Old code that uses forwardRef still\nfunction Bad() {\n  const ref = useRef(null);"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "forwardRef anymore. console.log(\"Got:\", inputRef.current.tagName); inputRef.current.focus(); Output (console): Got: INPUT (and the cursor is inside the input. No warnings.)...",
+        "whyItMatters": "Understanding ref as a Prop (React 19) helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     }
   ],
   "questions": [

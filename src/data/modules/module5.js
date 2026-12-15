@@ -1,4 +1,4 @@
-// Module 5 extracted from 5.pdf (7 dropdown topics) — Easy to edit!
+// Module 5 course content with topic-specific learning guides.
 export const module5 = {
   "id": "m5",
   "number": 5,
@@ -36,6 +36,16 @@ export const module5 = {
         "title": "Printing a stray '0' with Logical &&",
         "brokenCode": "{count && <Badge count={count} />} // Prints 0 when count is 0!",
         "fixedCode": "{count > 0 && <Badge count={count} />} // Cleanly hidden when 0!"
+      },
+      "learningGuide": {
+        "overview": "Use a normal if / else before the return. Decide what to show, then return it. CODE if (isLoggedIn) { <Greeting isLoggedIn={true} /> OUTPUT The page shows: Welcome back! (If...",
+        "whyItMatters": "Understanding if / else Rendering helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
       }
     },
     {
@@ -55,7 +65,17 @@ export const module5 = {
           "code": "function Greeting({ isLoggedIn }) {\n  return (\n  );\n}"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "The ternary operator is a short if / else that you can use inside JSX. CODE condition ? showThisIfTrue : showThisIfFalse CODE <h1>{isLoggedIn ? \"Welcome back!\" : \"Please log...",
+        "whyItMatters": "Understanding Ternary Operator helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m5-t3",
@@ -74,7 +94,17 @@ export const module5 = {
           "code": "function Inbox({ unreadCount }) {\n  return (\n    <div>\n    </div>\n  );\n}"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "Use && when you want to show something only if a condition is true, and show nothing otherwise. CODE condition && <ShowThis /> CODE <h2>Inbox</h2> {unreadCount > 0 && <p>You...",
+        "whyItMatters": "Understanding Logical && Operator helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m5-t4",
@@ -93,7 +123,17 @@ export const module5 = {
           "code": "function Profile({ user }) {\n    return <p>No user found.</p>;   // stop here\n  }\n  return (\n    <div>\n    </div>\n  );\n}"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "Early return means: check the special case first and return right away. The rest of the code does not run. It keeps your code clean and avoids deep nesting. React Conditional...",
+        "whyItMatters": "Understanding Early Return helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m5-t5",
@@ -112,7 +152,17 @@ export const module5 = {
           "code": "function Banner({ show }) {\n  }\n  return <div className=\"banner\">Big Sale Today!</div>;\n}"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "If a component returns null, React shows nothing for it. The component still exists, but it draws nothing on the page. CODE if (!show) { return null; <Banner show={false} />...",
+        "whyItMatters": "Understanding Rendering null helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m5-t6",
@@ -131,7 +181,17 @@ export const module5 = {
           "code": "import { useState } from \"react\";\nfunction App() {\n  const [show, setShow] = useState(false);\n  return (\n    <div>\n      <button onClick={() => setShow(!show)}>\n      </button>\n    </div>\n  );\n}"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "Combine state (useState) with conditional rendering. A button flips a true/false value, and the UI follows. React Conditional Rendering - Beginner Guide Page 5 CODE {show ?...",
+        "whyItMatters": "Understanding Show / Hide Toggle helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m5-t7",
@@ -150,7 +210,17 @@ export const module5 = {
           "code": "function TodoList({ loading, todos }) {\n    return <p>Loading...</p>;\n  }\n    return <p>No tasks yet. Add one!</p>;\n  }\n  return (\n      {todos.map((t) => <li key={t}>{t}</li>)}\n    </ul>\n  );\n}\n                               * Cook"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "When you fetch data, there are usually three situations. Good apps handle all of them:  Loading: data is still coming.  Empty: data came, but the list has nothing. ...",
+        "whyItMatters": "Understanding Loading and Empty States helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     }
   ],
   "questions": [

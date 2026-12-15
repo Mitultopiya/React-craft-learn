@@ -1,4 +1,4 @@
-// Module 8 extracted from 8.pdf (11 dropdown topics) — Easy to edit!
+// Module 8 course content with topic-specific learning guides.
 export const module8 = {
   "id": "m8",
   "number": 8,
@@ -36,6 +36,16 @@ export const module8 = {
         "title": "Making useEffect callback directly async",
         "brokenCode": "useEffect(async () => { await fetchData(); }, []); // BUG!",
         "fixedCode": "useEffect(() => {\n  let ignore = false;\n  (async () => { const d = await fetchData(); if (!ignore) setData(d); })();\n  return () => { ignore = true; };\n}, []);"
+      },
+      "learningGuide": {
+        "overview": "A component has one main job: take props and state, and return JSX. This is called rendering. Rendering should be a pure calculation: the same props and state always give the...",
+        "whyItMatters": "Understanding What Are Side Effects? helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
       }
     },
     {
@@ -55,7 +65,17 @@ export const module8 = {
           "code": "import { useEffect } from \"react\";\nuseEffect(() => {\n  // 1. The effect: code to run AFTER the component is on the screen\n  return () => {\n    // 2. Cleanup (optional): code to run before the next effect, or on removal\n  };\n}, [dependencies]);    // 3. Dependency array (optional): when to run\nEffect function The code you want to run. React calls it after the screen is updated\nCleanup function Optional. Returned from the effect. Undoes what the effect did\nfunction TitleDemo() {\n  const [count, setCount] = useState(0);\n  useEffect(() => {\n  }, [count]);\n  return <button onClick={() => setCount(count + 1)}>Clicked {count}</button>;\n}\nfunction Demo() {\n  useEffect(() => {\n  });\n  return <p>Hi</p>;\n}"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "React: useEffect and Lifecycle | Page 2 Part What it is Dependency array Optional. Tells React when to run the effect again A first example: show the count in the browser tab...",
+        "whyItMatters": "Understanding useEffect Syntax helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m8-t3",
@@ -74,7 +94,17 @@ export const module8 = {
           "code": "None: useEffect(fn) After every render\nEmpty: useEffect(fn, []) Once, after the first render (mount)\nValues: useEffect(fn, [a, b]) After the first render, and again when a or b changes\nfunction Demo() {\n  const [count, setCount] = useState(0);\n  const [other, setOther] = useState(0);\n  useEffect(() => { console.log(\"effect: no array\"); });\n  useEffect(() => { console.log(\"effect: empty []\"); }, []);\n  useEffect(() => { console.log(\"effect: [count]\"); }, [count]);\n  return (\n    <div>\n      <button onClick={() => setCount(count + 1)}>count</button>\n      <button onClick={() => setOther(other + 1)}>other</button>\n    </div>\n  );\n}\nfunction created inside your component is new on every render, so the effect would run every time."
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "The second argument of useEffect decides when the effect runs. Dependency array When the effect runs Here is a component with all three kinds. It has two buttons: one changes...",
+        "whyItMatters": "Understanding Dependency Array (none, empty, values) helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m8-t4",
@@ -93,7 +123,17 @@ export const module8 = {
           "code": "To stop it, return a function from your effect. React calls it:\nfunction Life({ n }) {\n  useEffect(() => {\n    return () => console.log(\"cleanup\", n);\n  }, [n]);\n  return <p>{n}</p>;\n}\nfunction WindowWidth() {\n  const [width, setWidth] = useState(window.innerWidth);\n  useEffect(() => {\n    function handleResize() {\n    }\n    return () => {\n    };\n  }, []);\n  return <p>Window width: {width}px</p>;\n}"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "Some effects start something: a timer, a listener, a connection. If you never stop it, it keeps running after the component is gone. This is a leak. When Why Before the...",
+        "whyItMatters": "Understanding Cleanup Function helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m8-t5",
@@ -112,7 +152,17 @@ export const module8 = {
           "code": "Mount The component appears on the screen for the first time useEffect(() => { ... }, [])\nUpdate Props or state change, so it renders again useEffect(() => { ... }, [value])\nUnmount The component is removed from the screen The cleanup function of the effect\nfunction Timeline() {\n  useEffect(() => {\n    return () => {\n    };\n  }, []);\n  return <p>Hello</p>;\n}"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "Every component lives through three stages: Stage What it means How to handle it with useEffect console.log(\"MOUNT: I appeared\"); console.log(\"UNMOUNT: I am leaving\");...",
+        "whyItMatters": "Understanding Component Lifecycle (Mount, Update, Unmount) helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m8-t6",
@@ -131,7 +181,17 @@ export const module8 = {
           "code": "function Welcome() {\n  useEffect(() => {\n  }, []);\n  return <h1>Welcome</h1>;\n}\nfunction ProductList() {\n  const [products, setProducts] = useState([]);\n  useEffect(() => {\n      .then((res) => res.json())\n      .then((data) => setProducts(data));\n  }, []);\n  return (\n      {products.map((p) => (\n    </ul>\n  );\n}"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "Use an empty dependency array []. The effect runs one time, after the first render. It does not run again, even when the component re-renders. console.log(\"Component...",
+        "whyItMatters": "Understanding Running an Effect Once helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m8-t7",
@@ -150,7 +210,17 @@ export const module8 = {
           "code": "function Counter() {\n  const [count, setCount] = useState(0);\n  useEffect(() => {\n  });                          // no dependency array!\n  return <p>{count}</p>;\n}\nfunction Results() {\n  const options = { page: 1 };          // NEW object on every render\n  useEffect(() => {\n  }, [options]);                        // BAD\n  // Fix: depend on a simple value instead\n  const page = 1;\n  useEffect(() => {\n  }, [page]);                           // GOOD\n}\nfunction Stale() {\n  const [count, setCount] = useState(0);\n  useEffect(() => {\n    const id = setInterval(() => {\n    }, 1000);\n    return () => clearInterval(id);\n  }, []);                           // created once, when count was 0\n  return <p>{count}</p>;\n}\nsetInterval(() => {\n  setCount((c) => c + 1);          // c is always the latest value\n}, 1000);\nrepeated events, and errors. Fix: always return a cleanup function (see section 4).\nfunction User({ id }) {\n  const [name, setName] = useState(null);"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "Mistake 1: Infinite loop An effect that changes state and has no dependency array loops forever: the effect changes state, React re-renders, the effect runs again, and so on....",
+        "whyItMatters": "Understanding Common Mistakes helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m8-t8",
@@ -169,7 +239,17 @@ export const module8 = {
           "code": "Where? onClick={...}, onSubmit={...} Inside useEffect\n// BAD: a state flag and an effect, just to react to a click\nconst [submitted, setSubmitted] = useState(false);\nuseEffect(() => {\n  }\n}, [submitted]);\n<button onClick={() => setSubmitted(true)}>Send</button>\n// GOOD: do it directly in the event handler\nfunction handleSubmit() {\n}\n<button onClick={handleSubmit}>Send</button>"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "Both run your code, but for a different reason. Event handler Effect (useEffect) Runs because... The user did something (click, type, submit) The component was shown, or a...",
+        "whyItMatters": "Understanding Effects vs Event Handlers helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m8-t9",
@@ -188,7 +268,17 @@ export const module8 = {
           "code": "// BAD: extra state + extra effect = an extra render\nfunction Profile() {\n  const [first, setFirst] = useState(\"Riya\");\n  const [last, setLast] = useState(\"Shah\");\n  const [full, setFull] = useState(\"\");\n  useEffect(() => {\n  }, [first, last]);\n  return <p>{full}</p>;\n}\n// GOOD: calculate it during render\nfunction Profile() {\n  const [first, setFirst] = useState(\"Riya\");\n  const [last, setLast] = useState(\"Shah\");\n  const full = first + \" \" + last;\n  return <p>{full}</p>;\n}"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "An effect is an escape hatch: a way to step outside React. Many beginners use effects when they are not needed. This makes code slower and harder to read. Case 1: Values you...",
+        "whyItMatters": "Understanding You Might Not Need an Effect helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m8-t10",
@@ -207,7 +297,17 @@ export const module8 = {
           "code": "function Demo() {\n  useLayoutEffect(() => {\n  });\n  useEffect(() => {\n  });\n  return <p>Hi</p>;\n}\nimport { useLayoutEffect, useRef, useState } from \"react\";\nfunction Box({ children }) {\n  const ref = useRef(null);\n  const [height, setHeight] = useState(0);\n  useLayoutEffect(() => {\n  }, []);\n  return <div ref={ref}>{children} (height: {height}px)</div>;\n}"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "useLayoutEffect is almost the same as useEffect. The only difference is when it runs. useEffect useLayoutEffect Runs... After the screen is painted After the DOM is updated,...",
+        "whyItMatters": "Understanding useLayoutEffect helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m8-t11",
@@ -226,7 +326,17 @@ export const module8 = {
           "code": "import { StrictMode } from \"react\";\nimport { createRoot } from \"react-dom/client\";\n  </StrictMode>\n);\nfunction Strict() {\n  useEffect(() => {\n    return () => console.log(\"cleanup\");\n  }, []);\n  return <p>Hi</p>;\n}"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "<StrictMode> is a helper component. It is usually already in your main.jsx (for example in Vite projects). It works only in development. In the production build, it does...",
+        "whyItMatters": "Understanding Strict Mode Double Rendering helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     }
   ],
   "questions": [

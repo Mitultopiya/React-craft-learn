@@ -1,4 +1,4 @@
-// Module 6 extracted from 6.pdf (8 dropdown topics) — Easy to edit!
+// Module 6 course content with topic-specific learning guides.
 export const module6 = {
   "id": "m6",
   "number": 6,
@@ -36,6 +36,16 @@ export const module6 = {
         "title": "Mutating state with sort() and using index keys",
         "brokenCode": "items.sort();\nitems.map((x, i) => <Row key={i} item={x} />);",
         "fixedCode": "const sorted = [...items].sort((a, b) => a.name.localeCompare(b.name));\nsorted.map(x => <Row key={x.id} item={x} />);"
+      },
+      "learningGuide": {
+        "overview": "map() is a normal JavaScript array method. It goes through every item and gives you back a new array. console.log(doubled); Output: [ 2, 4, 6 ] React can show an array of...",
+        "whyItMatters": "Understanding Rendering Lists with map() helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
       }
     },
     {
@@ -55,7 +65,17 @@ export const module6 = {
           "code": "list using the keys. Good keys let React:\n  {fruits.map((fruit) => (\n</ul>\n{items.map((item) => ("
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "A key is a special prop that gives each list item a unique ID. React uses it to remember which item is which. Real-life example: A teacher has 3 students, and each wears a...",
+        "whyItMatters": "Understanding Why Keys Matter helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m6-t3",
@@ -74,7 +94,17 @@ export const module6 = {
           "code": "import { useState } from \"react\";\nfunction Fruit({ name, onDelete }) {\n  const [liked, setLiked] = useState(false);\n  return (\n      <button onClick={() => setLiked(!liked)}>Like</button>\n      <button onClick={onDelete}>Delete</button>\n    </li>\n  );\n}\nfunction App() {\n  const [items, setItems] = useState([\n  function deleteItem(id) {\n    setItems(items.filter((item) => item.id !== id));\n  }\n  return (\n      {items.map((item, index) => (\n          onDelete={() => deleteItem(item.id)}\n    </ul>\n  );\n}\nfunction addItem(text) {\n  const newItem = { id: crypto.randomUUID(), text: text };\n}"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "A good key follows 3 rules: Rule Meaning Unique No two items in the same list share a key Stable The same item always has the same key Not random Never make a new key on...",
+        "whyItMatters": "Understanding Choosing a Proper Key (id vs index) helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m6-t4",
@@ -93,7 +123,17 @@ export const module6 = {
           "code": "const people = [\n];\nconst adults = people.filter((p) => p.age >= 25);\nconsole.log(adults.map((p) => p.name));\nfunction PeopleList() {\n  const [query, setQuery] = useState(\"\");\n  const visiblePeople = people.filter((p) =>\n  );\n  return (\n    <div>\n      <input value={query} onChange={(e) => setQuery(e.target.value)} />\n        {visiblePeople.map((p) => (\n      </ul>\n    </div>\n  );\n}"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "filter() keeps only the items that pass a test and gives you a new array. The original array does not change. Then you use map() to show the result. { id: 1, name: \"Riya\",...",
+        "whyItMatters": "Understanding Filtering Lists helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m6-t5",
@@ -112,7 +152,17 @@ export const module6 = {
           "code": "const nums = [3, 1, 2];\nconst wrong = nums.sort();          // changes nums too!\nconst nums2 = [3, 1, 2];\nconst right = [...nums2].sort();    // sorts a COPY\nconst nums = [10, 9, 1];\nconsole.log([...nums].sort((a, b) => a - b)); // smallest first\nconsole.log([...nums].sort((a, b) => b - a)); // biggest first\nconst names = [\"Zoya\", \"amit\", \"Riya\"];\nconsole.log([...names].sort((a, b) => a.localeCompare(b)));\nfunction SortedPeople() {\n  const [sortBy, setSortBy] = useState(\"name\");\n  const sorted = [...people].sort((a, b) =>\n  );\n  return (\n    <div>\n      <button onClick={() => setSortBy(\"name\")}>Sort by name</button>\n      <button onClick={() => setSortBy(\"age\")}>Sort by age</button>\n        {sorted.map((p) => (\n      </ul>\n    </div>\n  );\n}\nconst result = people\n  .filter((p) => p.age >= 25)          // 1. keep some\n  .sort((a, b) => a.age - b.age);      // 2. sort them (filter made a copy)\n// then: result.map((p) => <li key={p.id}>{p.name}</li>)"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "Sorting has two traps that every beginner meets. Trap 1: sort() changes the original array In React, you must never change state or props directly. So make a copy first,...",
+        "whyItMatters": "Understanding Sorting Lists helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m6-t6",
@@ -131,7 +181,17 @@ export const module6 = {
           "code": "function ProductCard({ name, price }) {\n  return (\n    </li>\n  );\n}\nfunction ProductList({ products }) {\n  return (\n      {products.map((product) => (\n    </ul>\n  );\n}\n* Pen - Rs 10\n* Notebook - Rs 50\n* Bag - Rs 400\n// same as: name={product.name} price={product.price} id={product.id}\nfunction Card(props) {\n  return <p>{props.key} / {props.id}</p>;\n}\nimport { Fragment } from \"react\";\n  {terms.map((t) => (\n    </Fragment>\n</dl>"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "When each item has more than a line of JSX, make it its own component. Then map() creates one component for every data item. React: Lists and Keys | Page 8 <li> {name} - Rs...",
+        "whyItMatters": "Understanding Rendering Lists of Components helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m6-t7",
@@ -150,7 +210,17 @@ export const module6 = {
           "code": "{items.map((item) => (\n    </li>\n</ul>\n// WRONG: key is inside the component, not on the item in map()\nfunction Item({ name }) {\n  return <li key={name}>{name}</li>;\n}\n{names.map((n) => <Item name={n} />)}      // warning: still no key here\n// RIGHT: key is on the component inside map()\n{names.map((n) => <Item key={n} name={n} />)}\nconst fruits = [\"a\", \"a\"];\n  {fruits.map((f) => <li key={f}>{f}</li>)}\n</ul>"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "Mistake 1: No key at all Result: the console warning Each child in a list should have a unique \"key\" prop, and slower, less safe updates. Fix: add key={item.id}. Mistake 2:...",
+        "whyItMatters": "Understanding Common Key Mistakes helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m6-t8",
@@ -169,7 +239,17 @@ export const module6 = {
           "code": "function Counter() {\n  const [count, setCount] = useState(0);\n  return (\n    <div>\n      <button onClick={() => setCount(count + 1)}>+</button>\n    </div>\n  );\n}\nfunction Profile() {\n  const [user, setUser] = useState(\"Riya\");\n  return (\n    <div>\n      <button onClick={() => setUser(user === \"Riya\" ? \"Amit\" : \"Riya\")}>\n      </button>\n    </div>\n  );\n}"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "Keys are not only for lists. You can put a key on any component. When the key changes, React throws away the old component and creates a fresh new one. A fresh component...",
+        "whyItMatters": "Understanding Using key to Reset Component State helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     }
   ],
   "questions": [

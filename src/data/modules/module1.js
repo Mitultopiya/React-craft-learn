@@ -1,4 +1,4 @@
-// Module 1 extracted from 1.pdf (17 dropdown topics) — Easy to edit!
+// Module 1 course content with topic-specific learning guides.
 export const module1 = {
   "id": "m1",
   "number": 1,
@@ -36,6 +36,16 @@ export const module1 = {
         "title": "Returning sibling elements without a Fragment",
         "brokenCode": "return (\n  <h1>Title</h1>\n  <p>Subtitle</p> // SyntaxError!\n);",
         "fixedCode": "return (\n  <>\n    <h1>Title</h1>\n    <p>Subtitle</p>\n  </>\n);"
+      },
+      "learningGuide": {
+        "overview": "JSX stands for JavaScript XML. It is a syntax extension for JavaScript that allows developers to write HTML-like markup directly inside JavaScript. JSX is commonly used to...",
+        "whyItMatters": "Understanding Introduction to JSX helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
       }
     },
     {
@@ -55,7 +65,17 @@ export const module1 = {
           "code": "const name = \"Mitul\";\nconst element = <h1>Hello {name}</h1>;"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "JSX is not HTML and it is not a separate programming language. It is syntax that is transformed into JavaScript before the browser executes the application. In this example,...",
+        "whyItMatters": "Understanding What is JSX? helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m1-t3",
@@ -74,7 +94,17 @@ export const module1 = {
           "code": "function Welcome() {\nreturn (\n<div>\n</div>\n);\n}"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "JSX provides a readable way to describe UI, allows JavaScript values to be embedded directly into markup, and makes React components easier to build and maintain....",
+        "whyItMatters": "Understanding Why Do We Use JSX? helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m1-t4",
@@ -93,7 +123,17 @@ export const module1 = {
           "code": "// HTML\n<div class=\"container\">Hello</div>\n// JSX\n<div className=\"container\">Hello</div>"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "JSX looks similar to HTML, but it follows JavaScript and React conventions. Common differences include className instead of class, camelCase event names, and self-closing...",
+        "whyItMatters": "Understanding JSX vs HTML helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m1-t5",
@@ -112,7 +152,17 @@ export const module1 = {
           "code": "const name = \"Mitul\";\nconst age = 25;\nExpressions can include variables, arithmetic, property access, function calls, ternary expressions, and other valid"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "JavaScript expressions can be placed inside curly braces {}. This is one of the most important JSX features. <h1>Hello {name}</h1> <p>Age: {age}</p> <p>Total: {10 + 20}</p>...",
+        "whyItMatters": "Understanding Embedding JavaScript Expressions with {} helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m1-t6",
@@ -131,7 +181,17 @@ export const module1 = {
           "code": "// Incorrect\nreturn (\n);\n// Correct\nreturn (\n<div>\n</div>\n);"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "A JSX expression returned by a component must have one root element. <h1>Hello</h1> <p>Welcome</p> <h1>Hello</h1> <p>Welcome</p>",
+        "whyItMatters": "Understanding JSX Rule: One Root Element helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m1-t7",
@@ -150,7 +210,17 @@ export const module1 = {
           "code": "// Short syntax\n</>\n// Explicit syntax\n</React.Fragment>"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "A Fragment lets you group multiple JSX elements without adding an unnecessary element to the DOM. <> <h1>Hello</h1> <p>Welcome</p> <React.Fragment> <h1>Hello</h1>...",
+        "whyItMatters": "Understanding React Fragments helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m1-t8",
@@ -169,7 +239,17 @@ export const module1 = {
           "code": "// Normal element\n// Self-closing elements\n<input type=\"text\" />"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "JSX requires elements to be properly closed. Elements with no children use a self-closing tag. <h1>Hello</h1> <img src=\"profile.jpg\" alt=\"Profile\" /> React Learning Module —...",
+        "whyItMatters": "Understanding JSX Closing Tags helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m1-t9",
@@ -188,7 +268,17 @@ export const module1 = {
           "code": "function App() {\nreturn (\n<div className=\"container\">\n<h1 className=\"title\">Hello React</h1>\n</div>\n);\n}"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "In JSX, use className to assign a CSS class.",
+        "whyItMatters": "Understanding className Instead of class helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m1-t10",
@@ -207,7 +297,17 @@ export const module1 = {
           "code": "<button onClick={handleClick}>Click</button>\n<input readOnly />\n<div tabIndex={0}>Content</div>\n<input autoFocus />"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "Many JSX attributes use camelCase because JSX follows JavaScript property naming conventions. Common examples include onClick, onChange, onMouseEnter, tabIndex, readOnly, and...",
+        "whyItMatters": "Understanding CamelCase Attributes helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m1-t11",
@@ -226,7 +326,17 @@ export const module1 = {
           "code": "*/}"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "JSX comments use JavaScript comment syntax inside curly braces. {/* This is a JSX comment */} {/* This is a multi-line JSX comment HTML comment syntax such as <!-- comment...",
+        "whyItMatters": "Understanding Comments in JSX helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m1-t12",
@@ -245,7 +355,17 @@ export const module1 = {
           "code": "// Correct\n<h1 style={{ color: \"red\", fontSize: \"30px\" }}>\n</h1>\nconst headingStyle = {\n};"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "The JSX style attribute receives a JavaScript object rather than a CSS string. Hello The first pair of braces enters a JavaScript expression. The second pair creates the...",
+        "whyItMatters": "Understanding Inline Styles in JSX helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m1-t13",
@@ -264,7 +384,17 @@ export const module1 = {
           "code": "const imageUrl = \"profile.jpg\";\nconst isDisabled = true;\n<button disabled={isDisabled}>Submit</button>"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "String attributes can be written directly, while JavaScript values are commonly placed inside braces. <img src={imageUrl} alt=\"Profile\" /> Using disabled by itself is...",
+        "whyItMatters": "Understanding JavaScript Values in JSX Attributes helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m1-t14",
@@ -283,7 +413,17 @@ export const module1 = {
           "code": "const user = {\n};\nconst skills = [\"HTML\", \"CSS\", \"JavaScript\"];"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "JavaScript objects and arrays can be used to provide data to JSX. name: \"Mitul\", age: 25, city: \"Ahmedabad\" <h1>{user.name}</h1> <p>{user.age}</p> <p>{user.city}</p>...",
+        "whyItMatters": "Understanding JSX with Objects and Arrays helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m1-t15",
@@ -302,7 +442,17 @@ export const module1 = {
           "code": "const isLoggedIn = true;\n</h1>\nconst isAdmin = true;\n{isAdmin && <button>Admin Panel</button>}"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "JSX can display different content using JavaScript expressions such as the ternary operator and logical AND. <h1> {isLoggedIn ? \"Welcome Back\" : \"Please Login\"}",
+        "whyItMatters": "Understanding Conditional JSX helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m1-t16",
@@ -321,7 +471,17 @@ export const module1 = {
           "code": "// JSX\nconst element = <h1>Hello</h1>;\n// Conceptually similar older transformation\nconst element = React.createElement(\n);\n// JSX\nconst element = (\n<div className=\"container\">\n</div>\n);\n// Conceptual React.createElement form\nconst element = React.createElement(\n);"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "Browsers do not execute JSX directly. React tooling transforms JSX into JavaScript. Historically, JSX has commonly been explained using React.createElement(). Modern React...",
+        "whyItMatters": "Understanding How JSX Compiles to JavaScript helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     },
     {
       "id": "m1-t17",
@@ -340,7 +500,17 @@ export const module1 = {
           "code": "// Wrong\n<div class=\"container\"></div>\n// Correct\n<div className=\"container\"></div>\n// Wrong\n// Correct\n// Wrong\n// Correct\n<h1 style={{ color: \"red\" }}>Hello</h1>"
         }
       ],
-      "commonMistake": null
+      "commonMistake": null,
+      "learningGuide": {
+        "overview": "1. Using class: Use className instead. 2. Forgetting to close an element: Self-close elements such as img, input, br, and hr. <img src=\"image.jpg\"> <img src=\"image.jpg\" /> 3....",
+        "whyItMatters": "Understanding Common JSX Mistakes helps you connect this idea to the way React applications are structured, rendered, and maintained.",
+        "studySteps": [
+          "Read the lesson overview and identify the main idea.",
+          "Study each example and explain what the code does before running it.",
+          "Change one small part of the example and observe the result.",
+          "Complete the three topic-specific questions, then revisit any concept you missed."
+        ]
+      }
     }
   ],
   "questions": [
