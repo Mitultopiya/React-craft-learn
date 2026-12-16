@@ -47,10 +47,10 @@ export default function LessonView({
   const [mistakeMode, setMistakeMode] = useState('broken');
   const enhancement = TOPIC_ENHANCEMENTS[topic.id];
 
-  // Topic-wise 5 questions for every single topic!
+  // Show exactly three topic-specific questions for each lesson.
   const exerciseQuestions = useMemo(() => {
     return (
-      TOPIC_EXERCISES[topic.id] || []
+      (TOPIC_EXERCISES[topic.id] || []).slice(0, 3)
     );
   }, [topic.id, moduleData.id]);
 

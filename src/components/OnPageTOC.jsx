@@ -16,7 +16,7 @@ export default function OnPageTOC({ topic }) {
         {topic.commonMistake && (
           <a className="toc-link" href="#common-mistake">Broken vs. Fixed</a>
         )}
-        <a className="toc-link" href="#exercise">Exercise (5 Questions)</a>
+        <a className="toc-link" href="#exercise">Exercise (3 Questions)</a>
       </nav>
 
       {topic.challengeGoal && (

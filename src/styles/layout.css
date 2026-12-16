@@ -163,6 +163,11 @@
   display: none;
 }
 
+/* Course Modules shortcut is mobile-menu-only */
+.mobile-modules-link {
+  display: none;
+}
+
 /* ---------- 2. WORKSPACE 3-COLUMN BODY ---------- */
 .workspace-body {
   flex: 1;
@@ -975,32 +980,278 @@
 }
 
 @media (max-width: 900px) {
-  .header-nav,
+  .top-header {
+    min-height: 62px;
+    height: auto;
+    padding: 10px 14px;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .header-left {
+    min-width: 0;
+    flex: 1 1 auto;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
 
   .mobile-menu-btn {
     display: grid;
+    flex: 0 0 36px;
+  }
+
+  .header-nav {
+    display: none;
+    position: absolute;
+    top: calc(100% + 1px);
+    left: 10px;
+    right: 10px;
+    width: auto;
+    max-width: none;
+    padding: 8px;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 3px;
+    background: var(--bg-surface);
+    border: 1px solid var(--border-light);
+    border-radius: 12px;
+    box-shadow: var(--shadow-md);
+    z-index: 80;
+  }
+
+  .top-header.mobile-nav-open .header-nav {
+    display: flex;
+  }
+
+  .nav-tab {
+    width: 100%;
+    flex: 0 0 auto;
+    text-align: left;
+    white-space: nowrap;
+    padding: 11px 12px;
+    font-size: 0.92rem;
+  }
+
+  .nav-tab.active {
+    background: var(--accent-primary-soft);
+    border-radius: 8px;
+  }
+
+  .nav-tab.active::after {
+    display: none;
+  }
+
+  .mobile-modules-link {
+    display: inline-flex !important;
+    align-items: center;
+    gap: 8px;
+    border-top: 1px solid var(--border-light);
+    margin-top: 4px;
+    padding-top: 13px;
+  }
+
+  .header-right {
+    flex: 0 0 auto;
+    gap: 7px;
+  }
+
+  .search-trigger {
+    min-width: 0;
+    width: 38px;
+    height: 36px;
+    justify-content: center;
+    padding: 0;
+  }
+
+  .search-trigger > span:first-child {
+    font-size: 0;
+    gap: 0 !important;
+  }
+
+  .kbd-badge {
+    display: none;
   }
 
   .left-sidebar {
     position: fixed;
     left: 0;
-    top: 62px;
-    z-index: 50;
-    transform: translateX(-100%);
-    transition: transform 0.2s ease;
+    top: 0;
+    z-index: 60;
+    width: min( min(86vw, 320px), 320px);
+    height: 100dvh;
+    max-height: 100dvh;
+    transform: translateX(-105%);
+    transition: transform 0.22s ease;
     box-shadow: var(--shadow-md);
+    padding-top: 62px;
+  }
+
+  .left-sidebar.collapsed {
+    width: min( min(86vw, 320px), 320px);
   }
 
   .left-sidebar.mobile-open {
     transform: translateX(0);
   }
 
+  .sidebar-footer {
+    padding-bottom: max(10px, env(safe-area-inset-bottom));
+  }
+
   .playground-split {
     grid-template-columns: 1fr;
   }
 
+  .playground-preview {
+    border-left: 0;
+    border-top: 1px solid var(--border-light);
+    min-height: 220px;
+  }
+
   .main-canvas {
+    width: 100%;
+    max-width: 100%;
     padding: 20px 16px 48px;
+  }
+
+  .hub-container {
+    width: 100%;
+    min-width: 0;
+    padding-left: 14px;
+    padding-right: 14px;
+  }
+
+  .right-toc {
+    display: none;
+  }
+
+  .tryit-overlay {
+    padding: 8px;
+  }
+
+  .tryit-modal {
+    width: 100%;
+    height: 94dvh;
+    max-height: 94dvh;
+  }
+
+  .tryit-split {
+    grid-template-columns: 1fr;
+    overflow-y: auto;
+  }
+
+  .tryit-editor-pane,
+  .tryit-preview-pane {
+    min-height: 260px;
+  }
+}
+
+@media (max-width: 600px) {
+  html, body {
+    font-size: 14px;
+    overflow-x: hidden;
+  }
+
+  .brand-name {
+    font-size: 1.12rem;
+  }
+
+  .top-header {
+    padding: 8px 10px;
+  }
+
+  .lesson-title {
+    font-size: clamp(1.65rem, 7vw, 2rem);
+    overflow-wrap: anywhere;
+  }
+
+  .breadcrumb {
+    flex-wrap: wrap;
+    font-size: 0.74rem;
+  }
+
+  .main-canvas {
+    padding: 18px 13px 40px;
+  }
+
+  .section-heading {
+    font-size: 1.25rem;
+  }
+
+  .example-box-card,
+  .deep-dive-card,
+  .learning-guide-card,
+  .bugfix-card {
+    max-width: 100%;
+    padding: 14px;
+  }
+
+  .example-code-surface,
+  .code-block pre {
+    max-width: 100%;
+    overflow-x: auto;
+  }
+
+  .exercise-card {
+    padding: 22px 14px;
+  }
+
+  .exercise-top-bar {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .exercise-progress-track {
+    width: 100%;
+    flex: none;
+  }
+
+  .exercise-title {
+    font-size: 1.35rem;
+  }
+
+  .exercise-option-row {
+    padding: 12px;
+    gap: 10px;
+  }
+
+  .exercise-option-text {
+    overflow-wrap: anywhere;
+    font-size: 0.82rem;
+  }
+
+  .exercise-actions,
+  .exercise-submit-btn {
+    width: 100%;
+  }
+
+  .playground-card,
+  .exercise-card,
+  .example-box-card,
+  .deep-dive-card {
+    min-width: 0;
+  }
+
+  .tryit-topbar {
+    padding: 10px;
+    flex-wrap: wrap;
+  }
+
+  .tryit-topbar-actions {
+    flex-wrap: wrap;
+  }
+
+  .tryit-tabs {
+    overflow-x: auto;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
   }
 }
 
@@ -1786,3 +2037,12 @@
 .source-notes { margin-top: 16px; border-top: 1px solid var(--border-light); padding-top: 12px; }
 .source-notes summary { cursor: pointer; color: var(--accent-primary); font-weight: 650; }
 .source-notes p { white-space: normal; font-size: .9rem; }
+
+
+/* Responsive overflow safeguards */
+img, video, canvas, iframe {
+  max-width: 100%;
+}
+.main-canvas, .workspace-body, .hub-container {
+  min-width: 0;
+}
