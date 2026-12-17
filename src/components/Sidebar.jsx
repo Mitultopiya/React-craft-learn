@@ -12,7 +12,7 @@ export default function Sidebar({
   onToggleCollapse,
   mobileOpen,
   onSelectTopic,
-  onSelectModule,
+  onSelectModule, 
   onSelectAllModules
 }) {
   const [openModules, setOpenModules] = useState([activeModuleId]);
